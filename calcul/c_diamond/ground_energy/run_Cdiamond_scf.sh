@@ -5,7 +5,7 @@
 rm -f *.dat *.in *.out
 
 # (Optionnel) Initialisation / vidage explicite du fichier de résultats
-> res_c_diamond.scf.dat
+> res_cdiamond.scf.dat
 
 for a in 6 6.5 7 7.5 8 8.5 9 9.5 10 10.5 11 11.5 ; do
     echo "Calcul pour celldm(1) = $a"
@@ -59,7 +59,6 @@ done
 #NR==1 {min=$2; a=$1} 
 #$2<min {min=$2; a=$1} 
 #END {print a, min}
-#' res_silicon.scf.dat)
 
 #echo "Énergie minimale (E0) : $E0_min Ry (a = $a_min a.u.)"
 
@@ -67,7 +66,6 @@ done
 #cp silicon.scf_${a_min}.in "$DIR_BANDS/"
 #cp silicon.scf_${a_min}.out "$DIR_BANDS/"
 
-#echo "Terminé !" res_silicon.scf.dat
 
 # Calcul du Bulk Modulus
 python3 bulk_modulus.py
