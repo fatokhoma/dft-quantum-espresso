@@ -82,7 +82,7 @@ cat > NaCl.scf_${a_opt}.in << EOF
 
 &SYSTEM
   ibrav=2,
-  celldm(1)=$a,
+  celldm(1)=$a_opt,
   nat=2,
   ntyp=2,
   occupations='fixed',
