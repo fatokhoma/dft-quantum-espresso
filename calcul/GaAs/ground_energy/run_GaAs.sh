@@ -59,11 +59,11 @@ sed -i 's/np.loadtxt(".*")/np.loadtxt("res_GaAs.scf.dat")/' bulk_modulus.py
 python3 bulk_modulus.py
 
 
-#a_opt=$(awk '/a0 = .* bohr/ {print $3}' Birch_Murnaghan_Parameters.txt)
+a_opt=$(awk '/a0 = .* bohr/ {print $3}' Birch_Murnaghan_Parameters.txt)
 #E0_opt=$(awk '/E0 = .* Ry/ {print $3}' Birch_Murnaghan_Parameters.txt)
-#echo "Le celldim() optimal est $a_opt"
+echo "Le celldim() optimal est $a_opt"
 #echo "L'énergie optimal est $E0_opt"
-a_opt=10.682
+##a_opt=10.682
 
 ecut_wfc=52
 ecut_rho=$((4 * ecut_wfc))

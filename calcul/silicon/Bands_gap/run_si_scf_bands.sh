@@ -2,7 +2,7 @@
 rm -f *.dat *.in *.out *.gnu *.rap *.png
 
 # Extraction directe de a_min
-a_min=$(awk 'NR==1{m=$2;a=$1} $2<m{m=$2;a=$1} END{print a}' ../ground_energy/res_silicon.scf.dat)
+a_min=$(awk '/a0 = .* bohr/ {print $3}' ../ground_energy/Birch_Murnaghan_Parameters.txt)
 E0_min=$(awk 'NR==1{m=$2;a=$1} $2<m{m=$2;a=$1} END{print m}' ../ground_energy/res_silicon.scf.dat)
 
 cp ../ground_energy/silicon.scf_${a_min}.in ./silicon.scf.in

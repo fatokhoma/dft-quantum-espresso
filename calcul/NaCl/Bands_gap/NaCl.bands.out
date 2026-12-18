@@ -1,5 +1,5 @@
 
-     Program PWSCF v.7.4 starts on 22Aug2026 at 16:18: 9 
+     Program PWSCF v.7.4 starts on 18Dec2026 at 16:15:29 
 
      This program is part of the open-source Quantum ESPRESSO suite
      for quantum simulation of materials; please cite
@@ -13,7 +13,7 @@
      Parallel version (MPI), running on     4 processors
 
      MPI processes distributed on     1 nodes
-     6497 MiB available memory on the printing compute node when the environment starts
+     6244 MiB available memory on the printing compute node when the environment starts
 
      Reading input from NaCl.bands.in
 
@@ -34,17 +34,17 @@
      Parallelization info
      --------------------
      sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
-     Min         167     167     52                 2827     2827     520
-     Max         169     169     53                 2828     2828     522
-     Sum         673     673    211                11311    11311    2085
+     Min         162     162     49                 2693     2693     477
+     Max         163     163     50                 2695     2695     481
+     Sum         649     649    199                10777    10777    1917
 
      Using Slab Decomposition
 
 
 
      bravais-lattice index     =            2
-     lattice parameter (alat)  =      11.0000  a.u.
-     unit-cell volume          =     332.7500 (a.u.)^3
+     lattice parameter (alat)  =      10.7766  a.u.
+     unit-cell volume          =     312.8844 (a.u.)^3
      number of atoms/cell      =            2
      number of atomic types    =            2
      number of electrons       =        16.00
@@ -912,39 +912,39 @@ T_2u   3.00  0.00 -1.00 -1.00  1.00 -3.00  0.00  1.00  1.00 -1.00
         k(  110) = (   0.0166667   0.0333333   0.0166667), wk =   0.0180180
         k(  111) = (   0.0000000   0.0000000   0.0000000), wk =   0.0180180
 
-     Dense  grid:    11311 G-vectors     FFT dimensions: (  32,  32,  32)
+     Dense  grid:    10777 G-vectors     FFT dimensions: (  32,  32,  32)
 
-     Dynamical RAM for                 wfc:       0.09 MB
+     Dynamical RAM for                 wfc:       0.08 MB
 
-     Dynamical RAM for     wfc (w. buffer):       0.09 MB
+     Dynamical RAM for     wfc (w. buffer):       0.08 MB
 
-     Dynamical RAM for           str. fact:       0.09 MB
+     Dynamical RAM for           str. fact:       0.08 MB
 
      Dynamical RAM for           local pot:       0.00 MB
 
-     Dynamical RAM for          nlocal pot:       0.17 MB
+     Dynamical RAM for          nlocal pot:       0.16 MB
 
      Dynamical RAM for                qrad:       2.03 MB
 
-     Dynamical RAM for          rho,v,vnew:       0.32 MB
+     Dynamical RAM for          rho,v,vnew:       0.31 MB
 
-     Dynamical RAM for           G-vectors:       0.18 MB
+     Dynamical RAM for           G-vectors:       0.17 MB
 
      Dynamical RAM for          h,s,v(r/c):       0.01 MB
 
      Dynamical RAM for          <psi|beta>:       0.01 MB
 
-     Dynamical RAM for      wfcinit/wfcrot:       0.18 MB
+     Dynamical RAM for      wfcinit/wfcrot:       0.17 MB
 
-     Dynamical RAM for           addusdens:       8.07 MB
+     Dynamical RAM for           addusdens:       7.69 MB
 
-     Estimated static dynamical RAM per process >       3.31 MB
+     Estimated static dynamical RAM per process >       3.27 MB
 
-     Estimated max dynamical RAM per process >      11.38 MB
+     Estimated max dynamical RAM per process >      10.96 MB
 
-     Estimated total dynamical RAM >      45.54 MB
+     Estimated total dynamical RAM >      43.85 MB
 
-     Check: negative core charge=   -0.000020
+     Check: negative core charge=   -0.000021
 
      The potential is recalculated from file :
      ../../../out/NaCl.save/charge-density
@@ -955,949 +955,950 @@ T_2u   3.00  0.00 -1.00 -1.00  1.00 -3.00  0.00  1.00  1.00 -1.00
      CG style diagonalization
 
      Computing kpt #:     1  of   111
-     total cpu time spent up to now is        0.6 secs
-
-     Computing kpt #:     2  of   111
-     total cpu time spent up to now is        0.8 secs
-
-     Computing kpt #:     3  of   111
-     total cpu time spent up to now is        0.9 secs
-
-     Computing kpt #:     4  of   111
-     total cpu time spent up to now is        1.1 secs
-
-     Computing kpt #:     5  of   111
-     total cpu time spent up to now is        1.2 secs
-
-     Computing kpt #:     6  of   111
-     total cpu time spent up to now is        1.4 secs
-
-     Computing kpt #:     7  of   111
-     total cpu time spent up to now is        1.5 secs
-
-     Computing kpt #:     8  of   111
-     total cpu time spent up to now is        1.7 secs
-
-     Computing kpt #:     9  of   111
-     total cpu time spent up to now is        1.8 secs
-
-     Computing kpt #:    10  of   111
-     total cpu time spent up to now is        1.9 secs
-
-     Computing kpt #:    11  of   111
-     total cpu time spent up to now is        2.0 secs
-
-     Computing kpt #:    12  of   111
-     total cpu time spent up to now is        2.2 secs
-
-     Computing kpt #:    13  of   111
-     total cpu time spent up to now is        2.3 secs
-
-     Computing kpt #:    14  of   111
-     total cpu time spent up to now is        2.5 secs
-
-     Computing kpt #:    15  of   111
-     total cpu time spent up to now is        2.6 secs
-
-     Computing kpt #:    16  of   111
-     total cpu time spent up to now is        2.7 secs
-
-     Computing kpt #:    17  of   111
-     total cpu time spent up to now is        2.9 secs
-
-     Computing kpt #:    18  of   111
-     total cpu time spent up to now is        3.0 secs
-
-     Computing kpt #:    19  of   111
      total cpu time spent up to now is        3.1 secs
 
-     Computing kpt #:    20  of   111
-     total cpu time spent up to now is        3.3 secs
-
-     Computing kpt #:    21  of   111
-     total cpu time spent up to now is        3.4 secs
-
-     Computing kpt #:    22  of   111
-     total cpu time spent up to now is        3.5 secs
-
-     Computing kpt #:    23  of   111
-     total cpu time spent up to now is        3.7 secs
-
-     Computing kpt #:    24  of   111
-     total cpu time spent up to now is        3.8 secs
-
-     Computing kpt #:    25  of   111
+     Computing kpt #:     2  of   111
      total cpu time spent up to now is        4.0 secs
 
-     Computing kpt #:    26  of   111
-     total cpu time spent up to now is        4.1 secs
-
-     Computing kpt #:    27  of   111
-     total cpu time spent up to now is        4.3 secs
-
-     Computing kpt #:    28  of   111
-     total cpu time spent up to now is        4.4 secs
-
-     Computing kpt #:    29  of   111
-     total cpu time spent up to now is        4.5 secs
-
-     Computing kpt #:    30  of   111
-     total cpu time spent up to now is        4.7 secs
-
-     Computing kpt #:    31  of   111
-     total cpu time spent up to now is        4.8 secs
-
-     Computing kpt #:    32  of   111
+     Computing kpt #:     3  of   111
      total cpu time spent up to now is        5.0 secs
 
-     Computing kpt #:    33  of   111
-     total cpu time spent up to now is        5.2 secs
-
-     Computing kpt #:    34  of   111
-     total cpu time spent up to now is        5.4 secs
-
-     Computing kpt #:    35  of   111
-     total cpu time spent up to now is        5.5 secs
-
-     Computing kpt #:    36  of   111
-     total cpu time spent up to now is        5.7 secs
-
-     Computing kpt #:    37  of   111
-     total cpu time spent up to now is        5.8 secs
-
-     Computing kpt #:    38  of   111
-     total cpu time spent up to now is        6.0 secs
-
-     Computing kpt #:    39  of   111
+     Computing kpt #:     4  of   111
      total cpu time spent up to now is        6.1 secs
 
-     Computing kpt #:    40  of   111
-     total cpu time spent up to now is        6.3 secs
+     Computing kpt #:     5  of   111
+     total cpu time spent up to now is        7.1 secs
 
-     Computing kpt #:    41  of   111
-     total cpu time spent up to now is        6.4 secs
+     Computing kpt #:     6  of   111
+     total cpu time spent up to now is        8.0 secs
 
-     Computing kpt #:    42  of   111
-     total cpu time spent up to now is        6.5 secs
-
-     Computing kpt #:    43  of   111
-     total cpu time spent up to now is        6.7 secs
-
-     Computing kpt #:    44  of   111
-     total cpu time spent up to now is        6.9 secs
-
-     Computing kpt #:    45  of   111
-     total cpu time spent up to now is        7.0 secs
-
-     Computing kpt #:    46  of   111
-     total cpu time spent up to now is        7.2 secs
-
-     Computing kpt #:    47  of   111
-     total cpu time spent up to now is        7.3 secs
-
-     Computing kpt #:    48  of   111
-     total cpu time spent up to now is        7.4 secs
-
-     Computing kpt #:    49  of   111
-     total cpu time spent up to now is        7.6 secs
-
-     Computing kpt #:    50  of   111
-     total cpu time spent up to now is        7.7 secs
-
-     Computing kpt #:    51  of   111
-     total cpu time spent up to now is        7.8 secs
-
-     Computing kpt #:    52  of   111
-     total cpu time spent up to now is        8.1 secs
-
-     Computing kpt #:    53  of   111
-     total cpu time spent up to now is        8.4 secs
-
-     Computing kpt #:    54  of   111
-     total cpu time spent up to now is        8.6 secs
-
-     Computing kpt #:    55  of   111
-     total cpu time spent up to now is        8.8 secs
-
-     Computing kpt #:    56  of   111
-     total cpu time spent up to now is        8.9 secs
-
-     Computing kpt #:    57  of   111
+     Computing kpt #:     7  of   111
      total cpu time spent up to now is        9.1 secs
 
-     Computing kpt #:    58  of   111
-     total cpu time spent up to now is        9.2 secs
+     Computing kpt #:     8  of   111
+     total cpu time spent up to now is       10.1 secs
 
-     Computing kpt #:    59  of   111
-     total cpu time spent up to now is        9.4 secs
+     Computing kpt #:     9  of   111
+     total cpu time spent up to now is       11.0 secs
 
-     Computing kpt #:    60  of   111
-     total cpu time spent up to now is        9.5 secs
-
-     Computing kpt #:    61  of   111
-     total cpu time spent up to now is        9.7 secs
-
-     Computing kpt #:    62  of   111
-     total cpu time spent up to now is        9.9 secs
-
-     Computing kpt #:    63  of   111
-     total cpu time spent up to now is       10.0 secs
-
-     Computing kpt #:    64  of   111
-     total cpu time spent up to now is       10.2 secs
-
-     Computing kpt #:    65  of   111
-     total cpu time spent up to now is       10.3 secs
-
-     Computing kpt #:    66  of   111
-     total cpu time spent up to now is       10.5 secs
-
-     Computing kpt #:    67  of   111
-     total cpu time spent up to now is       10.6 secs
-
-     Computing kpt #:    68  of   111
-     total cpu time spent up to now is       10.8 secs
-
-     Computing kpt #:    69  of   111
-     total cpu time spent up to now is       10.9 secs
-
-     Computing kpt #:    70  of   111
-     total cpu time spent up to now is       11.1 secs
-
-     Computing kpt #:    71  of   111
-     total cpu time spent up to now is       11.2 secs
-
-     Computing kpt #:    72  of   111
-     total cpu time spent up to now is       11.4 secs
-
-     Computing kpt #:    73  of   111
-     total cpu time spent up to now is       11.5 secs
-
-     Computing kpt #:    74  of   111
-     total cpu time spent up to now is       11.7 secs
-
-     Computing kpt #:    75  of   111
+     Computing kpt #:    10  of   111
      total cpu time spent up to now is       11.8 secs
 
-     Computing kpt #:    76  of   111
-     total cpu time spent up to now is       12.0 secs
+     Computing kpt #:    11  of   111
+     total cpu time spent up to now is       12.6 secs
 
-     Computing kpt #:    77  of   111
-     total cpu time spent up to now is       12.2 secs
+     Computing kpt #:    12  of   111
+     total cpu time spent up to now is       13.3 secs
 
-     Computing kpt #:    78  of   111
-     total cpu time spent up to now is       12.3 secs
+     Computing kpt #:    13  of   111
+     total cpu time spent up to now is       14.9 secs
 
-     Computing kpt #:    79  of   111
-     total cpu time spent up to now is       12.5 secs
+     Computing kpt #:    14  of   111
+     total cpu time spent up to now is       15.7 secs
 
-     Computing kpt #:    80  of   111
-     total cpu time spent up to now is       12.7 secs
+     Computing kpt #:    15  of   111
+     total cpu time spent up to now is       16.6 secs
 
-     Computing kpt #:    81  of   111
-     total cpu time spent up to now is       12.9 secs
-
-     Computing kpt #:    82  of   111
-     total cpu time spent up to now is       13.2 secs
-
-     Computing kpt #:    83  of   111
-     total cpu time spent up to now is       13.4 secs
-
-     Computing kpt #:    84  of   111
-     total cpu time spent up to now is       13.6 secs
-
-     Computing kpt #:    85  of   111
-     total cpu time spent up to now is       13.8 secs
-
-     Computing kpt #:    86  of   111
-     total cpu time spent up to now is       13.9 secs
-
-     Computing kpt #:    87  of   111
-     total cpu time spent up to now is       14.1 secs
-
-     Computing kpt #:    88  of   111
-     total cpu time spent up to now is       14.3 secs
-
-     Computing kpt #:    89  of   111
-     total cpu time spent up to now is       14.5 secs
-
-     Computing kpt #:    90  of   111
-     total cpu time spent up to now is       14.6 secs
-
-     Computing kpt #:    91  of   111
-     total cpu time spent up to now is       14.8 secs
-
-     Computing kpt #:    92  of   111
-     total cpu time spent up to now is       15.1 secs
-
-     Computing kpt #:    93  of   111
-     total cpu time spent up to now is       15.3 secs
-
-     Computing kpt #:    94  of   111
-     total cpu time spent up to now is       15.5 secs
-
-     Computing kpt #:    95  of   111
-     total cpu time spent up to now is       15.6 secs
-
-     Computing kpt #:    96  of   111
-     total cpu time spent up to now is       15.8 secs
-
-     Computing kpt #:    97  of   111
-     total cpu time spent up to now is       16.0 secs
-
-     Computing kpt #:    98  of   111
-     total cpu time spent up to now is       16.2 secs
-
-     Computing kpt #:    99  of   111
-     total cpu time spent up to now is       16.4 secs
-
-     Computing kpt #:   100  of   111
-     total cpu time spent up to now is       16.5 secs
-
-     Computing kpt #:   101  of   111
-     total cpu time spent up to now is       16.7 secs
-
-     Computing kpt #:   102  of   111
-     total cpu time spent up to now is       16.9 secs
-
-     Computing kpt #:   103  of   111
-     total cpu time spent up to now is       17.1 secs
-
-     Computing kpt #:   104  of   111
-     total cpu time spent up to now is       17.2 secs
-
-     Computing kpt #:   105  of   111
+     Computing kpt #:    16  of   111
      total cpu time spent up to now is       17.4 secs
 
-     Computing kpt #:   106  of   111
-     total cpu time spent up to now is       17.6 secs
-
-     Computing kpt #:   107  of   111
-     total cpu time spent up to now is       17.7 secs
-
-     Computing kpt #:   108  of   111
-     total cpu time spent up to now is       17.9 secs
-
-     Computing kpt #:   109  of   111
-     total cpu time spent up to now is       18.1 secs
-
-     Computing kpt #:   110  of   111
+     Computing kpt #:    17  of   111
      total cpu time spent up to now is       18.3 secs
 
+     Computing kpt #:    18  of   111
+     total cpu time spent up to now is       19.3 secs
+
+     Computing kpt #:    19  of   111
+     total cpu time spent up to now is       20.4 secs
+
+     Computing kpt #:    20  of   111
+     total cpu time spent up to now is       21.4 secs
+
+     Computing kpt #:    21  of   111
+     total cpu time spent up to now is       22.1 secs
+
+     Computing kpt #:    22  of   111
+     total cpu time spent up to now is       23.1 secs
+
+     Computing kpt #:    23  of   111
+     total cpu time spent up to now is       24.2 secs
+
+     Computing kpt #:    24  of   111
+     total cpu time spent up to now is       25.4 secs
+
+     Computing kpt #:    25  of   111
+     total cpu time spent up to now is       26.5 secs
+
+     Computing kpt #:    26  of   111
+     total cpu time spent up to now is       27.5 secs
+
+     Computing kpt #:    27  of   111
+     total cpu time spent up to now is       28.4 secs
+
+     Computing kpt #:    28  of   111
+     total cpu time spent up to now is       29.2 secs
+
+     Computing kpt #:    29  of   111
+     total cpu time spent up to now is       30.2 secs
+
+     Computing kpt #:    30  of   111
+     total cpu time spent up to now is       31.1 secs
+
+     Computing kpt #:    31  of   111
+     total cpu time spent up to now is       32.0 secs
+
+     Computing kpt #:    32  of   111
+     total cpu time spent up to now is       32.9 secs
+
+     Computing kpt #:    33  of   111
+     total cpu time spent up to now is       33.9 secs
+
+     Computing kpt #:    34  of   111
+     total cpu time spent up to now is       35.1 secs
+
+     Computing kpt #:    35  of   111
+     total cpu time spent up to now is       36.3 secs
+
+     Computing kpt #:    36  of   111
+     total cpu time spent up to now is       37.1 secs
+
+     Computing kpt #:    37  of   111
+     total cpu time spent up to now is       37.9 secs
+
+     Computing kpt #:    38  of   111
+     total cpu time spent up to now is       38.7 secs
+
+     Computing kpt #:    39  of   111
+     total cpu time spent up to now is       39.5 secs
+
+     Computing kpt #:    40  of   111
+     total cpu time spent up to now is       40.4 secs
+
+     Computing kpt #:    41  of   111
+     total cpu time spent up to now is       41.2 secs
+
+     Computing kpt #:    42  of   111
+     total cpu time spent up to now is       42.2 secs
+
+     Computing kpt #:    43  of   111
+     total cpu time spent up to now is       43.0 secs
+
+     Computing kpt #:    44  of   111
+     total cpu time spent up to now is       43.8 secs
+
+     Computing kpt #:    45  of   111
+     total cpu time spent up to now is       44.6 secs
+
+     Computing kpt #:    46  of   111
+     total cpu time spent up to now is       45.5 secs
+
+     Computing kpt #:    47  of   111
+     total cpu time spent up to now is       46.3 secs
+
+     Computing kpt #:    48  of   111
+     total cpu time spent up to now is       47.2 secs
+
+     Computing kpt #:    49  of   111
+     total cpu time spent up to now is       48.2 secs
+
+     Computing kpt #:    50  of   111
+     total cpu time spent up to now is       49.0 secs
+
+     Computing kpt #:    51  of   111
+     total cpu time spent up to now is       50.1 secs
+
+     Computing kpt #:    52  of   111
+     total cpu time spent up to now is       51.5 secs
+
+     Computing kpt #:    53  of   111
+     total cpu time spent up to now is       52.6 secs
+
+     Computing kpt #:    54  of   111
+     total cpu time spent up to now is       53.9 secs
+
+     Computing kpt #:    55  of   111
+     total cpu time spent up to now is       54.9 secs
+
+     Computing kpt #:    56  of   111
+     total cpu time spent up to now is       55.9 secs
+
+     Computing kpt #:    57  of   111
+     total cpu time spent up to now is       57.0 secs
+
+     Computing kpt #:    58  of   111
+     total cpu time spent up to now is       58.2 secs
+
+     Computing kpt #:    59  of   111
+     total cpu time spent up to now is       59.3 secs
+
+     Computing kpt #:    60  of   111
+     total cpu time spent up to now is       60.4 secs
+
+     Computing kpt #:    61  of   111
+     total cpu time spent up to now is       61.5 secs
+
+     Computing kpt #:    62  of   111
+     total cpu time spent up to now is       62.6 secs
+
+     Computing kpt #:    63  of   111
+     total cpu time spent up to now is       63.7 secs
+
+     Computing kpt #:    64  of   111
+     total cpu time spent up to now is       64.8 secs
+
+     Computing kpt #:    65  of   111
+     total cpu time spent up to now is       65.8 secs
+
+     Computing kpt #:    66  of   111
+     total cpu time spent up to now is       66.9 secs
+
+     Computing kpt #:    67  of   111
+     total cpu time spent up to now is       68.0 secs
+
+     Computing kpt #:    68  of   111
+     total cpu time spent up to now is       69.2 secs
+
+     Computing kpt #:    69  of   111
+     total cpu time spent up to now is       70.3 secs
+
+     Computing kpt #:    70  of   111
+     total cpu time spent up to now is       71.3 secs
+
+     Computing kpt #:    71  of   111
+     total cpu time spent up to now is       72.4 secs
+
+     Computing kpt #:    72  of   111
+     total cpu time spent up to now is       73.6 secs
+
+     Computing kpt #:    73  of   111
+     total cpu time spent up to now is       74.7 secs
+
+     Computing kpt #:    74  of   111
+     total cpu time spent up to now is       75.6 secs
+
+     Computing kpt #:    75  of   111
+     total cpu time spent up to now is       76.7 secs
+
+     Computing kpt #:    76  of   111
+     total cpu time spent up to now is       77.8 secs
+
+     Computing kpt #:    77  of   111
+     total cpu time spent up to now is       79.0 secs
+
+     Computing kpt #:    78  of   111
+     total cpu time spent up to now is       80.4 secs
+
+     Computing kpt #:    79  of   111
+     total cpu time spent up to now is       81.4 secs
+
+     Computing kpt #:    80  of   111
+     total cpu time spent up to now is       82.8 secs
+
+     Computing kpt #:    81  of   111
+     total cpu time spent up to now is       84.2 secs
+
+     Computing kpt #:    82  of   111
+     total cpu time spent up to now is       85.5 secs
+
+     Computing kpt #:    83  of   111
+     total cpu time spent up to now is       86.6 secs
+
+     Computing kpt #:    84  of   111
+     total cpu time spent up to now is       87.8 secs
+
+     Computing kpt #:    85  of   111
+     total cpu time spent up to now is       89.1 secs
+
+     Computing kpt #:    86  of   111
+     total cpu time spent up to now is       89.9 secs
+
+     Computing kpt #:    87  of   111
+     total cpu time spent up to now is       90.8 secs
+
+     Computing kpt #:    88  of   111
+     total cpu time spent up to now is       91.7 secs
+
+     Computing kpt #:    89  of   111
+     total cpu time spent up to now is       93.1 secs
+
+     Computing kpt #:    90  of   111
+     total cpu time spent up to now is       94.3 secs
+
+     Computing kpt #:    91  of   111
+     total cpu time spent up to now is       95.5 secs
+
+     Computing kpt #:    92  of   111
+     total cpu time spent up to now is       96.6 secs
+
+     Computing kpt #:    93  of   111
+     total cpu time spent up to now is       97.6 secs
+
+     Computing kpt #:    94  of   111
+     total cpu time spent up to now is       98.5 secs
+
+     Computing kpt #:    95  of   111
+     total cpu time spent up to now is       99.8 secs
+
+     Computing kpt #:    96  of   111
+     total cpu time spent up to now is      101.4 secs
+
+     Computing kpt #:    97  of   111
+     total cpu time spent up to now is      102.6 secs
+
+     Computing kpt #:    98  of   111
+     total cpu time spent up to now is      104.2 secs
+
+     Computing kpt #:    99  of   111
+     total cpu time spent up to now is      105.3 secs
+
+     Computing kpt #:   100  of   111
+     total cpu time spent up to now is      106.1 secs
+
+     Computing kpt #:   101  of   111
+     total cpu time spent up to now is      107.0 secs
+
+     Computing kpt #:   102  of   111
+     total cpu time spent up to now is      108.1 secs
+
+     Computing kpt #:   103  of   111
+     total cpu time spent up to now is      109.3 secs
+
+     Computing kpt #:   104  of   111
+     total cpu time spent up to now is      110.2 secs
+
+     Computing kpt #:   105  of   111
+     total cpu time spent up to now is      111.3 secs
+
+     Computing kpt #:   106  of   111
+     total cpu time spent up to now is      112.2 secs
+
+     Computing kpt #:   107  of   111
+     total cpu time spent up to now is      113.3 secs
+
+     Computing kpt #:   108  of   111
+     total cpu time spent up to now is      114.4 secs
+
+     Computing kpt #:   109  of   111
+     total cpu time spent up to now is      115.8 secs
+
+     Computing kpt #:   110  of   111
+     c_bands:  1 eigenvalues not converged
+     total cpu time spent up to now is      117.2 secs
+
      Computing kpt #:   111  of   111
-     total cpu time spent up to now is       18.5 secs
+     total cpu time spent up to now is      118.0 secs
 
-     ethr =  6.25E-11,  avg # of iterations = 31.0
+     ethr =  6.25E-11,  avg # of iterations = 30.6
 
-     total cpu time spent up to now is       18.5 secs
+     total cpu time spent up to now is      118.0 secs
 
      End of band structure calculation
 
-          k = 0.5000 0.5000 0.5000 (  1404 PWs)   bands (ev):
+          k = 0.5000 0.5000 0.5000 (  1350 PWs)   bands (ev):
 
-   -48.7876 -20.7069 -20.6898 -20.6898 -11.8887  -1.3315   0.1079   0.1079
-     7.4133  10.2008  10.9912  10.9912  14.7159  15.7909  15.7909  16.8779
+   -48.2297 -20.1580 -20.1352 -20.1352 -11.5349  -1.0776   0.5011   0.5011
+     7.9511  11.1064  11.5657  11.5657  15.5426  16.4510  16.4510  17.7537
 
-          k = 0.4750 0.4750 0.4750 (  1431 PWs)   bands (ev):
+          k = 0.4750 0.4750 0.4750 (  1347 PWs)   bands (ev):
 
-   -48.7876 -20.7070 -20.6900 -20.6900 -11.8904  -1.3235   0.1091   0.1091
-     7.4068  10.1897  10.9969  10.9969  14.7144  15.6558  15.6558  16.9321
+   -48.2297 -20.1578 -20.1352 -20.1352 -11.5369  -1.0688   0.5025   0.5025
+     7.9472  11.0893  11.5714  11.5714  15.5430  16.3248  16.3248  17.8476
 
-          k = 0.4500 0.4500 0.4500 (  1431 PWs)   bands (ev):
+          k = 0.4500 0.4500 0.4500 (  1344 PWs)   bands (ev):
 
-   -48.7876 -20.7066 -20.6900 -20.6900 -11.8952  -1.2997   0.1129   0.1129
-     7.3869  10.1584  11.0142  11.0142  14.7127  15.3681  15.3681  17.0671
+   -48.2297 -20.1573 -20.1351 -20.1351 -11.5427  -1.0424   0.5068   0.5068
+     7.9347  11.0402  11.5884  11.5884  15.5468  16.0422  16.0422  17.9887
 
-          k = 0.4250 0.4250 0.4250 (  1422 PWs)   bands (ev):
+          k = 0.4250 0.4250 0.4250 (  1344 PWs)   bands (ev):
 
-   -48.7876 -20.7060 -20.6899 -20.6899 -11.9030  -1.2604   0.1191   0.1191
-     7.3516  10.1126  11.0427  11.0427  14.7172  15.0403  15.0403  17.2800
+   -48.2297 -20.1566 -20.1351 -20.1351 -11.5523  -0.9990   0.5139   0.5139
+     7.9116  10.9661  11.6164  11.6164  15.5597  15.7102  15.7102  18.2111
 
-          k = 0.4000 0.4000 0.4000 (  1422 PWs)   bands (ev):
+          k = 0.4000 0.4000 0.4000 (  1338 PWs)   bands (ev):
 
-   -48.7876 -20.7052 -20.6899 -20.6899 -11.9137  -1.2060   0.1276   0.1276
-     7.2980  10.0604  11.0819  11.0819  14.7100  14.7100  14.7348  17.5576
+   -48.2298 -20.1555 -20.1350 -20.1350 -11.5652  -0.9389   0.5235   0.5235
+     7.8747  10.8771  11.6548  11.6548  15.3710  15.3710  15.5875  18.5010
 
-          k = 0.3750 0.3750 0.3750 (  1423 PWs)   bands (ev):
+          k = 0.3750 0.3750 0.3750 (  1344 PWs)   bands (ev):
 
-   -48.7877 -20.7043 -20.6898 -20.6898 -11.9269  -1.1374   0.1383   0.1383
-     7.2232  10.0116  11.1306  11.1306  14.3905  14.3905  14.7701  17.8868
+   -48.2298 -20.1543 -20.1349 -20.1349 -11.5813  -0.8631   0.5356   0.5356
+     7.8198  10.7855  11.7024  11.7024  15.0406  15.0406  15.6340  18.8440
 
-          k = 0.3500 0.3500 0.3500 (  1423 PWs)   bands (ev):
+          k = 0.3500 0.3500 0.3500 (  1341 PWs)   bands (ev):
 
-   -48.7877 -20.7032 -20.6897 -20.6897 -11.9422  -1.0553   0.1508   0.1508
-     7.1245   9.9756  11.1877  11.1877  14.0884  14.0884  14.8251  18.2554
+   -48.2298 -20.1528 -20.1348 -20.1348 -11.5999  -0.7725   0.5498   0.5498
+     7.7428  10.7038  11.7578  11.7578  14.7273  14.7273  15.7004  19.2263
 
-          k = 0.3250 0.3250 0.3250 (  1417 PWs)   bands (ev):
+          k = 0.3250 0.3250 0.3250 (  1347 PWs)   bands (ev):
 
-   -48.7877 -20.7019 -20.6896 -20.6896 -11.9594  -0.9610   0.1650   0.1650
-     7.0008   9.9603  11.2511  11.2511  13.8083  13.8083  14.9000  18.6479
+   -48.2299 -20.1513 -20.1347 -20.1347 -11.6207  -0.6685   0.5659   0.5659
+     7.6403  10.6430  11.8187  11.8187  14.4362  14.4362  15.7862  19.6270
 
-          k = 0.3000 0.3000 0.3000 (  1423 PWs)   bands (ev):
+          k = 0.3000 0.3000 0.3000 (  1344 PWs)   bands (ev):
 
-   -48.7878 -20.7006 -20.6895 -20.6895 -11.9778  -0.8558   0.1804   0.1804
-     6.8530   9.9709  11.3176  11.3176  13.5543  13.5543  14.9931  19.0129
+   -48.2299 -20.1495 -20.1345 -20.1345 -11.6431  -0.5525   0.5835   0.5835
+     7.5108  10.6113  11.8819  11.8819  14.1724  14.1724  15.8893  19.9678
 
-          k = 0.2750 0.2750 0.2750 (  1417 PWs)   bands (ev):
+          k = 0.2750 0.2750 0.2750 (  1344 PWs)   bands (ev):
 
-   -48.7878 -20.6991 -20.6894 -20.6894 -11.9971  -0.7414   0.1968   0.1968
-     6.6843  10.0096  11.3831  11.3831  13.3316  13.3316  15.1018  18.9820
+   -48.2300 -20.1477 -20.1344 -20.1344 -11.6664  -0.4264   0.6021   0.6021
+     7.3559  10.6134  11.9426  11.9426  13.9412  13.9412  16.0065  19.8467
 
-          k = 0.2500 0.2500 0.2500 (  1405 PWs)   bands (ev):
+          k = 0.2500 0.2500 0.2500 (  1339 PWs)   bands (ev):
 
-   -48.7878 -20.6975 -20.6893 -20.6893 -12.0167  -0.6196   0.2137   0.2137
-     6.4994  10.0764  11.4413  11.4413  13.1463  13.1463  15.2224  18.5208
+   -48.2300 -20.1457 -20.1342 -20.1342 -11.6901  -0.2923   0.6213   0.6213
+     7.1794  10.6501  11.9945  11.9945  13.7494  13.7494  16.1333  19.3661
 
-          k = 0.2250 0.2250 0.2250 (  1408 PWs)   bands (ev):
+          k = 0.2250 0.2250 0.2250 (  1339 PWs)   bands (ev):
 
-   -48.7879 -20.6961 -20.6892 -20.6892 -12.0362  -0.4927   0.2308   0.2308
-     6.3041  10.1694  11.4845  11.4845  13.0056  13.0056  15.3496  18.0219
+   -48.2301 -20.1438 -20.1340 -20.1340 -11.7136  -0.1525   0.6408   0.6408
+     6.9875  10.7194  12.0294  12.0294  13.6043  13.6043  16.2631  18.8559
 
-          k = 0.2000 0.2000 0.2000 (  1414 PWs)   bands (ev):
+          k = 0.2000 0.2000 0.2000 (  1336 PWs)   bands (ev):
 
-   -48.7879 -20.6948 -20.6891 -20.6891 -12.0551  -0.3632   0.2475   0.2475
-     6.1046  10.2854  11.5048  11.5048  12.9164  12.9164  15.4757  17.5439
+   -48.2301 -20.1419 -20.1339 -20.1339 -11.7363  -0.0100   0.6599   0.6599
+     6.7871  10.8177  12.0403  12.0403  13.5123  13.5123  16.3854  18.3722
 
-          k = 0.1750 0.1750 0.1750 (  1420 PWs)   bands (ev):
+          k = 0.1750 0.1750 0.1750 (  1342 PWs)   bands (ev):
 
-   -48.7879 -20.6936 -20.6890 -20.6890 -12.0729  -0.2341   0.2636   0.2636
-     5.9071  10.4204  11.4982  11.4982  12.8812  12.8812  15.5869  17.1081
+   -48.2302 -20.1401 -20.1338 -20.1338 -11.7578   0.1321   0.6783   0.6783
+     6.5856  10.9398  12.0238  12.0238  13.4747  13.4747  16.4796  17.9438
 
-          k = 0.1500 0.1500 0.1500 (  1423 PWs)   bands (ev):
+          k = 0.1500 0.1500 0.1500 (  1342 PWs)   bands (ev):
 
-   -48.7880 -20.6923 -20.6889 -20.6889 -12.0892  -0.1090   0.2786   0.2786
-     5.7180  10.5694  11.4676  11.4676  12.8946  12.8946  15.6544  16.7456
+   -48.2302 -20.1384 -20.1337 -20.1337 -11.7774   0.2699   0.6954   0.6954
+     6.3902  11.0797  11.9844  11.9844  13.4849  13.4849  16.5037  17.6154
 
-          k = 0.1250 0.1250 0.1250 (  1423 PWs)   bands (ev):
+          k = 0.1250 0.1250 0.1250 (  1345 PWs)   bands (ev):
 
-   -48.7880 -20.6912 -20.6888 -20.6888 -12.1037   0.0083   0.2920   0.2920
-     5.5433  10.7261  11.4218  11.4218  12.9440  12.9440  15.6228  16.5133
+   -48.2303 -20.1368 -20.1336 -20.1336 -11.7949   0.3991   0.7107   0.7107
+     6.2081  11.2301  11.9311  11.9311  13.5298  13.5298  16.4013  17.4452
 
-          k = 0.1000 0.1000 0.1000 (  1429 PWs)   bands (ev):
+          k = 0.1000 0.1000 0.1000 (  1351 PWs)   bands (ev):
 
-   -48.7880 -20.6904 -20.6888 -20.6888 -12.1160   0.1135   0.3036   0.3036
-     5.3893  10.8821  11.3711  11.3711  13.0139  13.0139  15.4628  16.4427
+   -48.2303 -20.1356 -20.1336 -20.1336 -11.8097   0.5150   0.7239   0.7239
+     6.0465  11.3820  11.8747  11.8747  13.5940  13.5940  16.1878  17.4206
 
-          k = 0.0750 0.0750 0.0750 (  1435 PWs)   bands (ev):
+          k = 0.0750 0.0750 0.0750 (  1357 PWs)   bands (ev):
 
-   -48.7881 -20.6897 -20.6888 -20.6888 -12.1259   0.2019   0.3129   0.3129
-     5.2616  11.0268  11.3243  11.3243  13.0890  13.0890  15.2469  16.4656
+   -48.2303 -20.1347 -20.1335 -20.1335 -11.8215   0.6125   0.7346   0.7346
+     5.9118  11.5238  11.8234  11.8234  13.6628  13.6628  15.9475  17.4617
 
-          k = 0.0500 0.0500 0.0500 (  1435 PWs)   bands (ev):
+          k = 0.0500 0.0500 0.0500 (  1357 PWs)   bands (ev):
 
-   -48.7881 -20.6891 -20.6887 -20.6887 -12.1331   0.2690   0.3198   0.3198
-     5.1658  11.1467  11.2872  11.2872  13.1553  13.1553  15.0526  16.5113
+   -48.2304 -20.1339 -20.1335 -20.1335 -11.8302   0.6866   0.7425   0.7425
+     5.8104  11.6419  11.7832  11.7832  13.7232  13.7232  15.7423  17.5140
 
-          k = 0.0250 0.0250 0.0250 (  1429 PWs)   bands (ev):
+          k = 0.0250 0.0250 0.0250 (  1363 PWs)   bands (ev):
 
-   -48.7881 -20.6888 -20.6886 -20.6886 -12.1375   0.3111   0.3240   0.3240
-     5.1063  11.2272  11.2637  11.2637  13.2009  13.2009  14.9215  16.5475
+   -48.2304 -20.1336 -20.1334 -20.1334 -11.8354   0.7331   0.7473   0.7473
+     5.7473  11.7210  11.7578  11.7578  13.7644  13.7644  15.6061  17.5527
 
-          k = 0.0000 0.0000 0.0000 (  1411 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.0000 (  1363 PWs)   bands (ev):
 
-   -48.7881 -20.6885 -20.6885 -20.6885 -12.1390   0.3254   0.3254   0.3254
-     5.0861  11.2557  11.2557  11.2557  13.2173  13.2173  14.8754  16.5608
+   -48.2304 -20.1334 -20.1334 -20.1334 -11.8372   0.7489   0.7489   0.7489
+     5.7258  11.7491  11.7491  11.7491  13.7791  13.7791  15.5584  17.5666
 
-          k = 0.0000 0.0000 0.0333 (  1423 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.0333 (  1363 PWs)   bands (ev):
 
-   -48.7881 -20.6887 -20.6886 -20.6886 -12.1381   0.3184   0.3239   0.3239
-     5.0981  11.2373  11.2611  11.2611  13.1943  13.2209  14.9029  16.5680
+   -48.2304 -20.1335 -20.1334 -20.1334 -11.8361   0.7411   0.7472   0.7472
+     5.7386  11.7302  11.7554  11.7554  13.7579  13.7827  15.5868  17.5738
 
-          k = 0.0000 0.0000 0.0667 (  1427 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.0667 (  1363 PWs)   bands (ev):
 
-   -48.7881 -20.6889 -20.6887 -20.6887 -12.1355   0.2974   0.3192   0.3192
-     5.1337  11.1837  11.2776  11.2776  13.1271  13.2315  14.9839  16.5896
+   -48.2304 -20.1337 -20.1335 -20.1335 -11.8330   0.7179   0.7419   0.7419
+     5.7764  11.6752  11.7741  11.7741  13.6958  13.7937  15.6705  17.5953
 
-          k = 0.0000 0.0000 0.1000 (  1427 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.1000 (  1359 PWs)   bands (ev):
 
-   -48.7881 -20.6891 -20.6887 -20.6887 -12.1312   0.2635   0.3115   0.3115
-     5.1921  11.0996  11.3049  11.3049  13.0207  13.2491  15.1138  16.6256
+   -48.2303 -20.1339 -20.1336 -20.1336 -11.8278   0.6804   0.7333   0.7333
+     5.8384  11.5885  11.8051  11.8051  13.5966  13.8120  15.8047  17.6312
 
-          k = 0.0000 0.0000 0.1333 (  1419 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.1333 (  1359 PWs)   bands (ev):
 
-   -48.7880 -20.6893 -20.6888 -20.6888 -12.1252   0.2179   0.3009   0.3009
-     5.2718  10.9909  11.3430  11.3430  12.8817  13.2737  15.2865  16.6758
+   -48.2303 -20.1344 -20.1337 -20.1337 -11.8207   0.6299   0.7214   0.7214
+     5.9229  11.4765  11.8483  11.8483  13.4655  13.8376  15.9833  17.6813
 
-          k = 0.0000 0.0000 0.1667 (  1419 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.1667 (  1343 PWs)   bands (ev):
 
-   -48.7880 -20.6897 -20.6889 -20.6889 -12.1177   0.1621   0.2875   0.2875
-     5.3710  10.8638  11.3915  11.3915  12.7169  13.3052  15.4959  16.7402
+   -48.2303 -20.1348 -20.1338 -20.1338 -11.8117   0.5682   0.7064   0.7064
+     6.0279  11.3453  11.9035  11.9035  13.3089  13.8702  16.2000  17.7457
 
-          k = 0.0000 0.0000 0.2000 (  1419 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.2000 (  1343 PWs)   bands (ev):
 
-   -48.7880 -20.6902 -20.6891 -20.6891 -12.1087   0.0980   0.2715   0.2715
-     5.4876  10.7239  11.4502  11.4502  12.5331  13.3434  15.7360  16.8186
+   -48.2303 -20.1355 -20.1340 -20.1340 -11.8009   0.4973   0.6886   0.6886
+     6.1511  11.2007  11.9700  11.9700  13.1324  13.9099  16.4488  17.8240
 
-          k = 0.0000 0.0000 0.2333 (  1427 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.2333 (  1331 PWs)   bands (ev):
 
-   -48.7880 -20.6908 -20.6893 -20.6893 -12.0984   0.0274   0.2532   0.2532
-     5.6193  10.5760  11.5187  11.5187  12.3359  13.3881  16.0023  16.9107
+   -48.2302 -20.1362 -20.1341 -20.1341 -11.7886   0.4193   0.6681   0.6681
+     6.2900  11.0477  12.0477  12.0477  12.9418  13.9565  16.7249  17.9161
 
-          k = 0.0000 0.0000 0.2667 (  1427 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.2667 (  1327 PWs)   bands (ev):
 
-   -48.7880 -20.6914 -20.6895 -20.6895 -12.0868  -0.0480   0.2328   0.2328
-     5.7639  10.4237  11.5966  11.5966  12.1307  13.4393  16.2906  17.0161
+   -48.2302 -20.1371 -20.1343 -20.1343 -11.7747   0.3360   0.6454   0.6454
+     6.4422  10.8901  12.1360  12.1360  12.7418  14.0097  17.0240  18.0215
 
-          k = 0.0000 0.0000 0.3000 (  1427 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.3000 (  1327 PWs)   bands (ev):
 
-   -48.7879 -20.6920 -20.6897 -20.6897 -12.0742  -0.1264   0.2106   0.2106
-     5.9190  10.2700  11.6835  11.6835  11.9217  13.4968  16.5981  17.1342
+   -48.2302 -20.1380 -20.1346 -20.1346 -11.7596   0.2495   0.6206   0.6206
+     6.6050  10.7309  12.2344  12.2344  12.5371  14.0692  17.3430  18.1398
 
-          k = 0.0000 0.0000 0.3333 (  1415 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.3333 (  1335 PWs)   bands (ev):
 
-   -48.7879 -20.6926 -20.6899 -20.6899 -12.0607  -0.2064   0.1868   0.1868
-     6.0822  10.1172  11.7128  11.7790  11.7790  13.5603  16.9221  17.2640
+   -48.2301 -20.1389 -20.1349 -20.1349 -11.7435   0.1612   0.5942   0.5942
+     6.7759  10.5724  12.3317  12.3425  12.3425  14.1347  17.6794  18.2698
 
-          k = 0.0000 0.0000 0.3667 (  1419 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.3667 (  1335 PWs)   bands (ev):
 
-   -48.7879 -20.6934 -20.6902 -20.6902 -12.0465  -0.2865   0.1619   0.1619
-     6.2512   9.9669  11.5075  11.8825  11.8825  13.6293  17.2608  17.4041
+   -48.2301 -20.1399 -20.1353 -20.1353 -11.7265   0.0727   0.5665   0.5665
+     6.9522  10.4165  12.1294  12.4596  12.4596  14.2062  18.0310  18.4104
 
-          k = 0.0000 0.0000 0.4000 (  1427 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.4000 (  1343 PWs)   bands (ev):
 
-   -48.7879 -20.6942 -20.6904 -20.6904 -12.0317  -0.3658   0.1360   0.1360
-     6.4232   9.8205  11.3092  11.9936  11.9936  13.7035  17.5525  17.5525
+   -48.2301 -20.1409 -20.1357 -20.1357 -11.7088  -0.0148   0.5378   0.5378
+     7.1310  10.2646  11.9339  12.5852  12.5852  14.2831  18.3960  18.5593
 
-          k = 0.0000 0.0000 0.4333 (  1411 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.4333 (  1335 PWs)   bands (ev):
 
-   -48.7878 -20.6947 -20.6906 -20.6906 -12.0166  -0.4431   0.1096   0.1096
-     6.5956   9.6791  11.1213  12.1120  12.1120  13.7826  17.7059  17.7059
+   -48.2300 -20.1419 -20.1359 -20.1359 -11.6906  -0.1001   0.5084   0.5084
+     7.3093  10.1178  11.7491  12.7188  12.7188  14.3651  18.7129  18.7129
 
-          k = 0.0000 0.0000 0.4667 (  1411 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.4667 (  1335 PWs)   bands (ev):
 
-   -48.7878 -20.6955 -20.6909 -20.6909 -12.0012  -0.5176   0.0828   0.0828
-     6.7654   9.5433  10.9472  12.2369  12.2369  13.8660  17.8586  17.8586
+   -48.2300 -20.1428 -20.1363 -20.1363 -11.6723  -0.1824   0.4788   0.4788
+     7.4836   9.9768  11.5789  12.8599  12.8599  14.4515  18.8653  18.8653
 
-          k = 0.0000 0.0000 0.5000 (  1427 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.5000 (  1331 PWs)   bands (ev):
 
-   -48.7878 -20.6964 -20.6912 -20.6912 -11.9858  -0.5888   0.0561   0.0561
-     6.9292   9.4140  10.7905  12.3679  12.3679  13.9531  18.0021  18.0021
+   -48.2299 -20.1436 -20.1367 -20.1367 -11.6540  -0.2609   0.4492   0.4492
+     7.6501   9.8425  11.4274  13.0078  13.0078  14.5417  19.0068  19.0068
 
-          k = 0.0000 0.0000 0.5333 (  1419 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.5333 (  1331 PWs)   bands (ev):
 
-   -48.7877 -20.6970 -20.6915 -20.6915 -11.9706  -0.6560   0.0296   0.0296
-     7.0832   9.2915  10.6550  12.5046  12.5046  14.0435  18.1222  18.1222
+   -48.2299 -20.1445 -20.1370 -20.1370 -11.6358  -0.3351   0.4200   0.4200
+     7.8044   9.7152  11.2992  13.1621  13.1621  14.6351  19.1212  19.1212
 
-          k = 0.0000 0.0000 0.5667 (  1419 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.5667 (  1335 PWs)   bands (ev):
 
-   -48.7877 -20.6976 -20.6917 -20.6917 -11.9557  -0.7188   0.0038   0.0038
-     7.2233   9.1763  10.5448  12.6463  12.6463  14.1361  18.1989  18.1989
+   -48.2298 -20.1454 -20.1374 -20.1374 -11.6181  -0.4045   0.3915   0.3915
+     7.9420   9.5955  11.1988  13.3220  13.3220  14.7310  19.1855  19.1855
 
-          k = 0.0000 0.0000 0.6000 (  1411 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.6000 (  1327 PWs)   bands (ev):
 
-   -48.7876 -20.6982 -20.6919 -20.6919 -11.9413  -0.7770  -0.0212  -0.0212
-     7.3456   9.0688  10.4637  12.7925  12.7925  14.2303  18.2112  18.2112
+   -48.2298 -20.1460 -20.1378 -20.1378 -11.6009  -0.4688   0.3639   0.3639
+     8.0584   9.4838  11.1307  13.4872  13.4872  14.8283  19.1768  19.1768
 
-          k = 0.0000 0.0000 0.6333 (  1427 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.6333 (  1335 PWs)   bands (ev):
 
-   -48.7876 -20.6989 -20.6923 -20.6923 -11.9275  -0.8304  -0.0452  -0.0452
-     7.4464   8.9692  10.4146  12.9424  12.9424  14.3247  18.1498  18.1498
+   -48.2297 -20.1469 -20.1381 -20.1381 -11.5845  -0.5278   0.3375   0.3375
+     8.1501   9.3802  11.0978  13.6568  13.6568  14.9260  19.0880  19.0880
 
-          k = 0.0000 0.0000 0.6667 (  1427 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.6667 (  1331 PWs)   bands (ev):
 
-   -48.7876 -20.6994 -20.6925 -20.6925 -11.9145  -0.8788  -0.0678  -0.0678
-     7.5236   8.8776  10.3989  13.0953  13.0953  14.4185  18.0256  18.0256
+   -48.2297 -20.1474 -20.1384 -20.1384 -11.5691  -0.5813   0.3126   0.3126
+     8.2152   9.2850  11.1011  13.8302  13.8302  15.0230  18.9343  18.9343
 
-          k = 0.0000 0.0000 0.7000 (  1431 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.7000 (  1335 PWs)   bands (ev):
 
-   -48.7876 -20.6999 -20.6928 -20.6928 -11.9024  -0.9222  -0.0889  -0.0889
-     7.5767   8.7944  10.4159  13.2502  13.2502  14.5105  17.8594  17.8594
+   -48.2297 -20.1480 -20.1388 -20.1388 -11.5547  -0.6293   0.2894   0.2894
+     8.2546   9.1985  11.1388  14.0064  14.0064  15.1180  18.7393  18.7393
 
-          k = 0.0000 0.0000 0.7333 (  1419 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.7333 (  1335 PWs)   bands (ev):
 
-   -48.7875 -20.7002 -20.6929 -20.6929 -11.8913  -0.9607  -0.1082  -0.1082
-     7.6077   8.7196  10.4621  13.4059  13.4059  14.5992  17.6704  17.6704
+   -48.2296 -20.1485 -20.1391 -20.1391 -11.5415  -0.6718   0.2682   0.2682
+     8.2712   9.1207  11.2062  14.1845  14.1845  15.2094  18.5227  18.5227
 
-          k = 0.0000 0.0000 0.7667 (  1407 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.7667 (  1335 PWs)   bands (ev):
 
-   -48.7875 -20.7005 -20.6930 -20.6930 -11.8813  -0.9942  -0.1257  -0.1257
-     7.6202   8.6533  10.5314  13.5606  13.5606  14.6832  17.4724  17.4724
+   -48.2296 -20.1490 -20.1393 -20.1393 -11.5296  -0.7088   0.2490   0.2490
+     8.2701   9.0518  11.2961  14.3627  14.3627  15.2959  18.2974  18.2974
 
-          k = 0.0000 0.0000 0.8000 (  1411 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.8000 (  1347 PWs)   bands (ev):
 
-   -48.7875 -20.7009 -20.6932 -20.6932 -11.8724  -1.0229  -0.1412  -0.1412
-     7.6191   8.5957  10.6164  13.7120  13.7120  14.7606  17.2473  17.2751
+   -48.2296 -20.1495 -20.1396 -20.1396 -11.5191  -0.7406   0.2320   0.2320
+     8.2567   8.9919  11.4002  14.5390  14.5390  15.3757  18.0728  18.0728
 
-          k = 0.0000 0.0000 0.8333 (  1403 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.8333 (  1339 PWs)   bands (ev):
 
-   -48.7875 -20.7010 -20.6934 -20.6934 -11.8648  -1.0469  -0.1545  -0.1545
-     7.6092   8.5469  10.7087  13.8571  13.8571  14.8298  17.0106  17.0868
+   -48.2296 -20.1497 -20.1398 -20.1398 -11.5101  -0.7671   0.2174   0.2174
+     8.2364   8.9411  11.5093  14.7102  14.7102  15.4472  17.8567  17.8567
 
-          k = 0.0000 0.0000 0.8667 (  1403 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.8667 (  1338 PWs)   bands (ev):
 
-   -48.7875 -20.7012 -20.6935 -20.6935 -11.8585  -1.0664  -0.1655  -0.1655
-     7.5951   8.5068  10.7996  13.9913  13.9913  14.8894  16.8058  16.9145
+   -48.2295 -20.1499 -20.1400 -20.1400 -11.5027  -0.7886   0.2053   0.2053
+     8.2139   8.8994  11.6147  14.8718  14.8718  15.5085  17.6561  17.6561
 
-          k = 0.0000 0.0000 0.9000 (  1403 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.9000 (  1338 PWs)   bands (ev):
 
-   -48.7874 -20.7013 -20.6936 -20.6936 -11.8536  -1.0813  -0.1742  -0.1742
-     7.5804   8.4756  10.8809  14.1088  14.1088  14.9376  16.6388  16.7658
+   -48.2295 -20.1501 -20.1401 -20.1401 -11.4969  -0.8051   0.1958   0.1958
+     8.1928   8.8670  11.7076  15.0166  15.0166  15.5582  17.4795  17.4795
 
-          k = 0.0000 0.0000 0.9333 (  1420 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.9333 (  1338 PWs)   bands (ev):
 
-   -48.7874 -20.7016 -20.6938 -20.6938 -11.8500  -1.0919  -0.1805  -0.1805
-     7.5679   8.4533  10.9453  14.2020  14.2020  14.9731  16.5146  16.6495
+   -48.2295 -20.1503 -20.1402 -20.1402 -11.4927  -0.8169   0.1890   0.1890
+     8.1759   8.8438  11.7805  15.1349  15.1349  15.5948  17.3380  17.3380
 
-          k = 0.0000 0.0000 0.9667 (  1428 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.9667 (  1350 PWs)   bands (ev):
 
-   -48.7875 -20.7018 -20.6939 -20.6939 -11.8479  -1.0983  -0.1842  -0.1842
-     7.5597   8.4398  10.9865  14.2626  14.2626  14.9948  16.4381  16.5747
+   -48.2295 -20.1505 -20.1403 -20.1403 -11.4901  -0.8239   0.1849   0.1849
+     8.1650   8.8298  11.8271  15.2140  15.2140  15.6171  17.2444  17.2444
 
-          k = 0.0000 0.0000 1.0000 (  1428 PWs)   bands (ev):
+          k = 0.0000 0.0000 1.0000 (  1338 PWs)   bands (ev):
 
-   -48.7874 -20.7018 -20.6939 -20.6939 -11.8472  -1.1004  -0.1855  -0.1855
-     7.5568   8.4354  11.0008  14.2838  14.2838  15.0022  16.4122  16.5489
+   -48.2295 -20.1504 -20.1403 -20.1403 -11.4893  -0.8262   0.1835   0.1835
+     8.1612   8.8252  11.8431  15.2421  15.2421  15.6248  17.2118  17.2118
 
-          k = 0.0000 0.0333 1.0000 (  1422 PWs)   bands (ev):
+          k = 0.0000 0.0333 1.0000 (  1342 PWs)   bands (ev):
 
-   -48.7874 -20.7018 -20.6939 -20.6938 -11.8471  -1.0983  -0.1886  -0.1869
-     7.5659   8.4428  10.9939  14.1886  14.2883  15.0730  16.4391  16.5433
+   -48.2295 -20.1504 -20.1403 -20.1403 -11.4891  -0.8239   0.1800   0.1818
+     8.1709   8.8337  11.8347  15.0993  15.2463  15.7426  17.2076  17.2123
 
-          k = 0.0000 0.0667 1.0000 (  1414 PWs)   bands (ev):
+          k = 0.0000 0.0667 1.0000 (  1336 PWs)   bands (ev):
 
-   -48.7874 -20.7016 -20.6939 -20.6938 -11.8467  -1.0920  -0.1977  -0.1912
-     7.5932   8.4651  10.9736  13.9731  14.3018  15.2138  16.5208  16.5264
+   -48.2295 -20.1503 -20.1404 -20.1403 -11.4887  -0.8171   0.1697   0.1769
+     8.1998   8.8591  11.8097  14.8401  15.2587  15.9270  17.1955  17.2139
 
-          k = 0.0000 0.1000 1.0000 (  1410 PWs)   bands (ev):
+          k = 0.0000 0.1000 1.0000 (  1332 PWs)   bands (ev):
 
-   -48.7874 -20.7015 -20.6940 -20.6938 -11.8461  -1.0817  -0.2128  -0.1981
-     7.6380   8.5017  10.9399  13.7116  14.3243  15.3500  16.4974  16.5538
+   -48.2295 -20.1502 -20.1404 -20.1403 -11.4879  -0.8059   0.1528   0.1691
+     8.2473   8.9010  11.7683  14.5538  15.2795  16.0893  17.1743  17.2165
 
-          k = 0.0000 0.1333 1.0000 (  1408 PWs)   bands (ev):
+          k = 0.0000 0.1333 1.0000 (  1332 PWs)   bands (ev):
 
-   -48.7874 -20.7013 -20.6941 -20.6940 -11.8454  -1.0672  -0.2335  -0.2073
-     7.6997   8.5524  10.8933  13.4327  14.3558  15.4583  16.4555  16.5574
+   -48.2295 -20.1500 -20.1406 -20.1405 -11.4869  -0.7902   0.1295   0.1586
+     8.3127   8.9589  11.7112  14.2582  15.3086  16.2171  17.1431  17.2199
 
-          k = 0.0000 0.1667 1.0000 (  1416 PWs)   bands (ev):
+          k = 0.0000 0.1667 1.0000 (  1328 PWs)   bands (ev):
 
-   -48.7874 -20.7011 -20.6943 -20.6942 -11.8444  -1.0488  -0.2595  -0.2184
-     7.7772   8.6164  10.8343  13.1484  14.3964  15.5385  16.3999  16.5615
+   -48.2295 -20.1497 -20.1408 -20.1406 -11.4857  -0.7702   0.1004   0.1460
+     8.3948   9.0320  11.6390  13.9606  15.3460  16.3136  17.1008  17.2243
 
-          k = 0.0000 0.2000 1.0000 (  1420 PWs)   bands (ev):
+          k = 0.0000 0.2000 1.0000 (  1334 PWs)   bands (ev):
 
-   -48.7874 -20.7009 -20.6945 -20.6943 -11.8434  -1.0266  -0.2902  -0.2308
-     7.8689   8.6928  10.7634  12.8652  14.4460  15.5973  16.3301  16.5663
+   -48.2295 -20.1494 -20.1412 -20.1408 -11.4843  -0.7459   0.0659   0.1318
+     8.4920   9.1195  11.5526  13.6656  15.3918  16.3856  17.0466  17.2289
 
-          k = 0.0000 0.2333 1.0000 (  1424 PWs)   bands (ev):
+          k = 0.0000 0.2333 1.0000 (  1330 PWs)   bands (ev):
 
-   -48.7874 -20.7007 -20.6948 -20.6945 -11.8423  -1.0006  -0.3252  -0.2440
-     7.9730   8.7808  10.6816  12.5876  14.5047  15.6415  16.2464  16.5713
+   -48.2295 -20.1491 -20.1415 -20.1409 -11.4828  -0.7177   0.0268   0.1168
+     8.6023   9.2203  11.4531  13.3770  15.4458  16.4404  16.9801  17.2340
 
-          k = 0.0000 0.2667 1.0000 (  1418 PWs)   bands (ev):
+          k = 0.0000 0.2667 1.0000 (  1326 PWs)   bands (ev):
 
-   -48.7874 -20.7004 -20.6951 -20.6946 -11.8411  -0.9711  -0.3639  -0.2574
-     8.0869   8.8791  10.5895  12.3194  14.5725  15.6759  16.1497  16.5766
+   -48.2295 -20.1486 -20.1418 -20.1410 -11.4813  -0.6855  -0.0164   0.1015
+     8.7231   9.3332  11.3417  13.0982  15.5081  16.4829  16.9015  17.2393
 
-          k = 0.0000 0.3000 1.0000 (  1414 PWs)   bands (ev):
+          k = 0.0000 0.3000 1.0000 (  1332 PWs)   bands (ev):
 
-   -48.7874 -20.7000 -20.6954 -20.6946 -11.8400  -0.9383  -0.4057  -0.2704
-     8.2075   8.9866  10.4882  12.0646  14.6493  15.7032  16.0412  16.5818
+   -48.2295 -20.1483 -20.1423 -20.1412 -11.4798  -0.6497  -0.0629   0.0866
+     8.8510   9.4568  11.2195  12.8331  15.5784  16.5166  16.8115  17.2444
 
-          k = 0.0000 0.3333 1.0000 (  1422 PWs)   bands (ev):
+          k = 0.0000 0.3333 1.0000 (  1336 PWs)   bands (ev):
 
-   -48.7874 -20.6997 -20.6958 -20.6948 -11.8390  -0.9023  -0.4499  -0.2825
-     8.3305   9.1020  10.3786  11.8279  14.7349  15.7249  15.9231  16.5867
+   -48.2295 -20.1479 -20.1427 -20.1414 -11.4785  -0.6104  -0.1121   0.0729
+     8.9815   9.5898  11.0880  12.5866  15.6567  16.5434  16.7120  17.2492
 
-          k = 0.0000 0.3667 1.0000 (  1420 PWs)   bands (ev):
+          k = 0.0000 0.3667 1.0000 (  1332 PWs)   bands (ev):
 
-   -48.7874 -20.6993 -20.6961 -20.6949 -11.8381  -0.8636  -0.4960  -0.2932
-     8.4503   9.2239  10.2619  11.6151  14.8291  15.7423  15.7983  16.5911
+   -48.2295 -20.1474 -20.1432 -20.1415 -11.4772  -0.5680  -0.1633   0.0608
+     9.1088   9.7306  10.9485  12.3645  15.7425  16.5646  16.6053  17.2537
 
-          k = 0.0000 0.4000 1.0000 (  1420 PWs)   bands (ev):
+          k = 0.0000 0.4000 1.0000 (  1342 PWs)   bands (ev):
 
-   -48.7874 -20.6990 -20.6965 -20.6950 -11.8373  -0.8223  -0.5433  -0.3020
-     8.5594   9.3509  10.1393  11.4336  14.9315  15.6692  15.7556  16.5947
+   -48.2295 -20.1469 -20.1437 -20.1418 -11.4762  -0.5228  -0.2157   0.0508
+     9.2250   9.8777  10.8024  12.1746  15.8356  16.4933  16.5805  17.2572
 
-          k = 0.0000 0.4333 1.0000 (  1430 PWs)   bands (ev):
+          k = 0.0000 0.4333 1.0000 (  1336 PWs)   bands (ev):
 
-   -48.7875 -20.6986 -20.6970 -20.6951 -11.8367  -0.7788  -0.5912  -0.3085
-     8.6487   9.4816  10.0118  11.2926  15.0415  15.5383  15.7651  16.5974
+   -48.2295 -20.1464 -20.1442 -20.1418 -11.4755  -0.4752  -0.2687   0.0434
+     9.3202  10.0296  10.6515  12.0268  15.9352  16.3788  16.5921  17.2599
 
-          k = 0.0000 0.4667 1.0000 (  1428 PWs)   bands (ev):
+          k = 0.0000 0.4667 1.0000 (  1340 PWs)   bands (ev):
 
-   -48.7875 -20.6982 -20.6974 -20.6952 -11.8364  -0.7335  -0.6393  -0.3125
-     8.7081   9.6145   9.8810  11.2023  15.1584  15.4083  15.7708  16.5991
+   -48.2295 -20.1459 -20.1448 -20.1419 -11.4750  -0.4255  -0.3217   0.0388
+     9.3837  10.1845  10.4971  11.9318  16.0406  16.2639  16.5989  17.2615
 
-          k = 0.0000 0.5000 1.0000 (  1424 PWs)   bands (ev):
+          k = 0.0000 0.5000 1.0000 (  1348 PWs)   bands (ev):
 
-   -48.7874 -20.6978 -20.6978 -20.6951 -11.8363  -0.6869  -0.6869  -0.3139
-     8.7290   9.7481   9.7481  11.1711  15.2811  15.2811  15.7727  16.5996
+   -48.2295 -20.1454 -20.1454 -20.1420 -11.4749  -0.3742  -0.3742   0.0372
+     9.4061  10.3408  10.3408  11.8989  16.1505  16.1505  16.6011  17.2620
 
-          k = 0.0000 0.5333 1.0000 (  1428 PWs)   bands (ev):
+          k = 0.0000 0.5333 1.0000 (  1340 PWs)   bands (ev):
 
-   -48.7875 -20.6982 -20.6974 -20.6952 -11.8364  -0.7335  -0.6393  -0.3125
-     8.7081   9.6145   9.8810  11.2023  15.1584  15.4083  15.7708  16.5991
+   -48.2295 -20.1459 -20.1448 -20.1419 -11.4750  -0.4255  -0.3217   0.0388
+     9.3837  10.1845  10.4971  11.9318  16.0406  16.2639  16.5989  17.2615
 
-          k = 0.0000 0.5667 1.0000 (  1430 PWs)   bands (ev):
+          k = 0.0000 0.5667 1.0000 (  1336 PWs)   bands (ev):
 
-   -48.7875 -20.6986 -20.6970 -20.6951 -11.8367  -0.7788  -0.5912  -0.3085
-     8.6487   9.4816  10.0118  11.2926  15.0415  15.5383  15.7651  16.5974
+   -48.2295 -20.1464 -20.1442 -20.1418 -11.4755  -0.4752  -0.2687   0.0434
+     9.3202  10.0296  10.6515  12.0268  15.9352  16.3788  16.5921  17.2599
 
-          k = 0.0000 0.6000 1.0000 (  1420 PWs)   bands (ev):
+          k = 0.0000 0.6000 1.0000 (  1342 PWs)   bands (ev):
 
-   -48.7874 -20.6990 -20.6965 -20.6950 -11.8373  -0.8223  -0.5433  -0.3020
-     8.5594   9.3509  10.1393  11.4336  14.9315  15.6692  15.7556  16.5947
+   -48.2295 -20.1469 -20.1437 -20.1418 -11.4762  -0.5228  -0.2157   0.0508
+     9.2250   9.8777  10.8024  12.1746  15.8356  16.4933  16.5805  17.2572
 
-          k = 0.0000 0.6333 1.0000 (  1420 PWs)   bands (ev):
+          k = 0.0000 0.6333 1.0000 (  1332 PWs)   bands (ev):
 
-   -48.7874 -20.6993 -20.6961 -20.6949 -11.8381  -0.8636  -0.4960  -0.2932
-     8.4503   9.2239  10.2619  11.6151  14.8291  15.7423  15.7983  16.5911
+   -48.2295 -20.1474 -20.1432 -20.1415 -11.4772  -0.5680  -0.1633   0.0608
+     9.1088   9.7306  10.9485  12.3645  15.7425  16.5646  16.6053  17.2537
 
-          k = 0.0000 0.6667 1.0000 (  1422 PWs)   bands (ev):
+          k = 0.0000 0.6667 1.0000 (  1336 PWs)   bands (ev):
 
-   -48.7874 -20.6997 -20.6958 -20.6948 -11.8390  -0.9023  -0.4499  -0.2825
-     8.3305   9.1020  10.3786  11.8279  14.7349  15.7249  15.9231  16.5867
+   -48.2295 -20.1479 -20.1427 -20.1414 -11.4785  -0.6104  -0.1121   0.0729
+     8.9815   9.5898  11.0880  12.5866  15.6567  16.5434  16.7120  17.2492
 
-          k = 0.0000 0.7000 1.0000 (  1414 PWs)   bands (ev):
+          k = 0.0000 0.7000 1.0000 (  1332 PWs)   bands (ev):
 
-   -48.7874 -20.7000 -20.6954 -20.6946 -11.8400  -0.9383  -0.4057  -0.2704
-     8.2075   8.9866  10.4882  12.0646  14.6493  15.7032  16.0412  16.5818
+   -48.2295 -20.1483 -20.1423 -20.1412 -11.4798  -0.6497  -0.0629   0.0866
+     8.8510   9.4568  11.2195  12.8331  15.5784  16.5166  16.8115  17.2444
 
-          k = 0.0000 0.7333 1.0000 (  1418 PWs)   bands (ev):
+          k = 0.0000 0.7333 1.0000 (  1326 PWs)   bands (ev):
 
-   -48.7874 -20.7004 -20.6951 -20.6946 -11.8411  -0.9711  -0.3639  -0.2574
-     8.0869   8.8791  10.5895  12.3194  14.5725  15.6759  16.1497  16.5766
+   -48.2295 -20.1486 -20.1418 -20.1410 -11.4813  -0.6855  -0.0164   0.1015
+     8.7231   9.3332  11.3417  13.0982  15.5081  16.4829  16.9015  17.2393
 
-          k = 0.0000 0.7667 1.0000 (  1424 PWs)   bands (ev):
+          k = 0.0000 0.7667 1.0000 (  1330 PWs)   bands (ev):
 
-   -48.7874 -20.7007 -20.6948 -20.6945 -11.8423  -1.0006  -0.3252  -0.2440
-     7.9730   8.7808  10.6816  12.5876  14.5047  15.6415  16.2464  16.5713
+   -48.2295 -20.1491 -20.1415 -20.1409 -11.4828  -0.7177   0.0268   0.1168
+     8.6023   9.2203  11.4531  13.3770  15.4458  16.4404  16.9801  17.2340
 
-          k = 0.0000 0.8000 1.0000 (  1420 PWs)   bands (ev):
+          k = 0.0000 0.8000 1.0000 (  1334 PWs)   bands (ev):
 
-   -48.7874 -20.7009 -20.6945 -20.6943 -11.8434  -1.0266  -0.2902  -0.2308
-     7.8689   8.6928  10.7634  12.8652  14.4460  15.5973  16.3301  16.5663
+   -48.2295 -20.1494 -20.1412 -20.1408 -11.4843  -0.7459   0.0659   0.1318
+     8.4920   9.1195  11.5526  13.6656  15.3918  16.3856  17.0466  17.2289
 
-          k = 0.0000 0.8333 1.0000 (  1416 PWs)   bands (ev):
+          k = 0.0000 0.8333 1.0000 (  1328 PWs)   bands (ev):
 
-   -48.7874 -20.7011 -20.6943 -20.6942 -11.8444  -1.0488  -0.2595  -0.2184
-     7.7772   8.6164  10.8343  13.1484  14.3964  15.5385  16.3999  16.5615
+   -48.2295 -20.1497 -20.1408 -20.1406 -11.4857  -0.7702   0.1004   0.1460
+     8.3948   9.0320  11.6390  13.9606  15.3460  16.3136  17.1008  17.2243
 
-          k = 0.0000 0.8667 1.0000 (  1408 PWs)   bands (ev):
+          k = 0.0000 0.8667 1.0000 (  1332 PWs)   bands (ev):
 
-   -48.7874 -20.7013 -20.6941 -20.6940 -11.8454  -1.0672  -0.2335  -0.2073
-     7.6997   8.5524  10.8933  13.4327  14.3558  15.4583  16.4555  16.5574
+   -48.2295 -20.1500 -20.1406 -20.1405 -11.4869  -0.7902   0.1295   0.1586
+     8.3127   8.9589  11.7112  14.2582  15.3086  16.2171  17.1431  17.2199
 
-          k = 0.0000 0.9000 1.0000 (  1410 PWs)   bands (ev):
+          k = 0.0000 0.9000 1.0000 (  1332 PWs)   bands (ev):
 
-   -48.7874 -20.7015 -20.6940 -20.6938 -11.8461  -1.0817  -0.2128  -0.1981
-     7.6380   8.5017  10.9399  13.7116  14.3243  15.3500  16.4974  16.5538
+   -48.2295 -20.1502 -20.1404 -20.1403 -11.4879  -0.8059   0.1528   0.1691
+     8.2473   8.9010  11.7683  14.5538  15.2795  16.0893  17.1743  17.2165
 
-          k = 0.0000 0.9333 1.0000 (  1414 PWs)   bands (ev):
+          k = 0.0000 0.9333 1.0000 (  1336 PWs)   bands (ev):
 
-   -48.7874 -20.7016 -20.6939 -20.6938 -11.8467  -1.0920  -0.1977  -0.1912
-     7.5932   8.4651  10.9736  13.9731  14.3018  15.2138  16.5208  16.5264
+   -48.2295 -20.1503 -20.1404 -20.1403 -11.4887  -0.8171   0.1697   0.1769
+     8.1998   8.8591  11.8097  14.8401  15.2587  15.9270  17.1955  17.2139
 
-          k = 0.0000 0.9667 1.0000 (  1422 PWs)   bands (ev):
+          k = 0.0000 0.9667 1.0000 (  1342 PWs)   bands (ev):
 
-   -48.7874 -20.7018 -20.6939 -20.6938 -11.8471  -1.0983  -0.1886  -0.1869
-     7.5659   8.4428  10.9939  14.1886  14.2883  15.0730  16.4391  16.5433
+   -48.2295 -20.1504 -20.1403 -20.1403 -11.4891  -0.8239   0.1800   0.1818
+     8.1709   8.8337  11.8347  15.0993  15.2463  15.7426  17.2076  17.2123
 
-          k = 0.0000 1.0000 1.0000 (  1428 PWs)   bands (ev):
+          k = 0.0000 1.0000 1.0000 (  1338 PWs)   bands (ev):
 
-   -48.7874 -20.7018 -20.6939 -20.6939 -11.8472  -1.1004  -0.1855  -0.1855
-     7.5568   8.4354  11.0008  14.2838  14.2838  15.0022  16.4122  16.5489
+   -48.2295 -20.1504 -20.1403 -20.1403 -11.4893  -0.8262   0.1835   0.1835
+     8.1612   8.8252  11.8431  15.2421  15.2421  15.6248  17.2118  17.2118
 
-          k = 0.0000 0.9667 0.9667 (  1416 PWs)   bands (ev):
+          k = 0.0000 0.9667 0.9667 (  1344 PWs)   bands (ev):
 
-   -48.7874 -20.7017 -20.6938 -20.6938 -11.8469  -1.0962  -0.1962  -0.1837
-     7.5750   8.4503  10.9872  14.1590  14.2315  15.1412  16.4641  16.5213
+   -48.2295 -20.1504 -20.1404 -20.1403 -11.4890  -0.8217   0.1714   0.1853
+     8.1804   8.8422  11.8264  15.0415  15.1876  15.8402  17.1835  17.2328
 
-          k = 0.0000 0.9333 0.9333 (  1414 PWs)   bands (ev):
+          k = 0.0000 0.9333 0.9333 (  1328 PWs)   bands (ev):
 
-   -48.7874 -20.7015 -20.6941 -20.6937 -11.8463  -1.0837  -0.2277  -0.1785
-     7.6278   8.4947  10.9474  13.9124  14.0917  15.4303  16.4396  16.6029
+   -48.2295 -20.1501 -20.1407 -20.1400 -11.4881  -0.8081   0.1363   0.1909
+     8.2357   8.8938  11.7775  14.7375  15.0412  16.1889  17.1008  17.2954
 
-          k = 0.0000 0.9000 0.9000 (  1410 PWs)   bands (ev):
+          k = 0.0000 0.9000 0.9000 (  1328 PWs)   bands (ev):
 
-   -48.7874 -20.7012 -20.6946 -20.6935 -11.8453  -1.0631  -0.2775  -0.1700
-     7.7113   8.5675  10.8837  13.6441  13.8999  15.7692  16.3079  16.7023
+   -48.2295 -20.1498 -20.1413 -20.1399 -11.4867  -0.7857   0.0805   0.2000
+     8.3211   8.9805  11.6997  14.4358  14.8391  16.5647  16.9665  17.3958
 
-          k = 0.0000 0.8667 0.8667 (  1414 PWs)   bands (ev):
+          k = 0.0000 0.8667 0.8667 (  1326 PWs)   bands (ev):
 
-   -48.7874 -20.7010 -20.6953 -20.6933 -11.8441  -1.0345  -0.3424  -0.1582
-     7.8192   8.6659  10.7999  13.3800  13.6900  16.1313  16.1316  16.8145
+   -48.2295 -20.1495 -20.1421 -20.1396 -11.4852  -0.7546   0.0082   0.2126
+     8.4283   9.1016  11.5978  14.1480  14.6159  16.7866  16.9559  17.5297
 
-          k = 0.0000 0.8333 0.8333 (  1422 PWs)   bands (ev):
+          k = 0.0000 0.8333 0.8333 (  1332 PWs)   bands (ev):
 
-   -48.7874 -20.7006 -20.6961 -20.6932 -11.8431  -0.9982  -0.4182  -0.1433
-     7.9455   8.7833  10.7003  13.1286  13.4897  15.9175  16.5091  16.9506
+   -48.2295 -20.1490 -20.1431 -20.1393 -11.4837  -0.7151  -0.0761   0.2285
+     8.5499   9.2518  11.4774  13.8776  14.3989  16.5683  17.3588  17.6913
 
-          k = 0.0000 0.8000 0.8000 (  1418 PWs)   bands (ev):
+          k = 0.0000 0.8000 0.8000 (  1328 PWs)   bands (ev):
 
-   -48.7874 -20.7002 -20.6968 -20.6929 -11.8423  -0.9547  -0.5004  -0.1256
-     8.0846   8.9083  10.5898  12.8934  13.3228  15.6747  16.8977  17.1060
+   -48.2295 -20.1484 -20.1442 -20.1390 -11.4826  -0.6677  -0.1673   0.2474
+     8.6806   9.4193  11.3444  13.6263  14.2120  16.3197  17.7713  17.8753
 
-          k = 0.0000 0.7667 0.7667 (  1420 PWs)   bands (ev):
+          k = 0.0000 0.7667 0.7667 (  1334 PWs)   bands (ev):
 
-   -48.7875 -20.6996 -20.6977 -20.6927 -11.8423  -0.9044  -0.5844  -0.1054
-     8.2327   9.0241  10.4729  12.6766  13.2124  15.4105  17.2754  17.2949
+   -48.2295 -20.1478 -20.1454 -20.1386 -11.4822  -0.6129  -0.2603   0.2692
+     8.8178   9.5859  11.2043  13.3953  14.0784  16.0488  18.0753  18.1917
 
-          k = 0.0000 0.7333 0.7333 (  1422 PWs)   bands (ev):
+          k = 0.0000 0.7333 0.7333 (  1334 PWs)   bands (ev):
 
-   -48.7875 -20.6991 -20.6986 -20.6923 -11.8433  -0.8479  -0.6663  -0.0829
-     8.3861   9.1120  10.3543  12.4797  13.1808  15.1324  17.4525  17.5539
+   -48.2295 -20.1471 -20.1465 -20.1381 -11.4831  -0.5512  -0.3506   0.2933
+     8.9586   9.7303  11.0624  13.1857  14.0218  15.7630  18.2855  18.5263
 
-          k = 0.0000 0.7000 0.7000 (  1432 PWs)   bands (ev):
+          k = 0.0000 0.7000 0.7000 (  1324 PWs)   bands (ev):
 
-   -48.7875 -20.6995 -20.6986 -20.6921 -11.8456  -0.7859  -0.7420  -0.0585
-     8.5387   9.1586  10.2379  12.3038  13.2459  14.8464  17.5481  17.6293
+   -48.2295 -20.1476 -20.1462 -20.1376 -11.4856  -0.4833  -0.4339   0.3196
+     9.0976   9.8350  10.9231  12.9982  14.0634  15.4688  18.4983  18.4985
 
-          k = 0.0000 0.6667 0.6667 (  1430 PWs)   bands (ev):
+          k = 0.0000 0.6667 0.6667 (  1316 PWs)   bands (ev):
 
-   -48.7875 -20.7002 -20.6979 -20.6917 -11.8495  -0.8085  -0.7190  -0.0326
-     8.6731   9.1706  10.1275  12.1498  13.4160  14.5578  17.4676  17.7942
+   -48.2295 -20.1485 -20.1453 -20.1371 -11.4901  -0.5068  -0.4101   0.3477
+     9.2212   9.8983  10.7907  12.8338  14.2158  15.1713  18.3906  18.7033
 
-          k = 0.0000 0.6333 0.6333 (  1432 PWs)   bands (ev):
+          k = 0.0000 0.6333 0.6333 (  1326 PWs)   bands (ev):
 
-   -48.7875 -20.7009 -20.6972 -20.6914 -11.8554  -0.8629  -0.6482  -0.0055
-     8.7381   9.1998  10.0266  12.0185  13.6870  14.2708  17.3107  17.9279
+   -48.2295 -20.1495 -20.1445 -20.1367 -11.4969  -0.5662  -0.3324   0.3770
+     9.2989   9.9475  10.6686  12.6930  14.4788  14.8751  18.2015  18.8810
 
-          k = 0.0000 0.6000 0.6000 (  1428 PWs)   bands (ev):
+          k = 0.0000 0.6000 0.6000 (  1332 PWs)   bands (ev):
 
-   -48.7875 -20.7012 -20.6965 -20.6910 -11.8633  -0.9030  -0.5742   0.0223
-     8.6783   9.3106   9.9381  11.9106  13.9888  14.0460  17.0809  18.0014
+   -48.2296 -20.1502 -20.1436 -20.1363 -11.5062  -0.6096  -0.2511   0.4073
+     9.2892  10.0317  10.5600  12.5764  14.5835  14.8407  17.9349  18.9981
 
-          k = 0.0000 0.5667 0.5667 (  1436 PWs)   bands (ev):
+          k = 0.0000 0.5667 0.5667 (  1326 PWs)   bands (ev):
 
-   -48.7876 -20.7016 -20.6959 -20.6907 -11.8735  -0.9271  -0.4981   0.0504
-     8.5247   9.4835   9.8647  11.8266  13.7142  14.4754  16.7885  17.9893
+   -48.2296 -20.1504 -20.1427 -20.1358 -11.5183  -0.6354  -0.1674   0.4380
+     9.1840  10.1718  10.4678  12.4846  14.2996  15.2836  17.6023  19.0133
 
-          k = 0.0000 0.5333 0.5333 (  1426 PWs)   bands (ev):
+          k = 0.0000 0.5333 0.5333 (  1332 PWs)   bands (ev):
 
-   -48.7876 -20.7016 -20.6951 -20.6903 -11.8860  -0.9341  -0.4209   0.0784
-     8.3215   9.6848   9.8088  11.7671  13.4494  14.9516  16.4565  17.8959
+   -48.2297 -20.1506 -20.1418 -20.1355 -11.5331  -0.6423  -0.0822   0.4689
+     9.0110  10.3518  10.3944  12.4179  14.0255  15.7848  17.2260  18.9226
 
-          k = 0.0000 0.5000 0.5000 (  1428 PWs)   bands (ev):
+          k = 0.0000 0.5000 0.5000 (  1340 PWs)   bands (ev):
 
-   -48.7876 -20.7014 -20.6944 -20.6901 -11.9006  -0.9231  -0.3435   0.1061
-     8.0904   9.7724   9.9002  11.7322  13.1959  15.4058  16.1600  17.7509
+   -48.2297 -20.1504 -20.1410 -20.1351 -11.5507  -0.6294   0.0034   0.4993
+     8.7968  10.3419  10.5542  12.3765  13.7628  16.2773  16.8792  18.7665
 
-          k = 0.0000 0.4667 0.4667 (  1420 PWs)   bands (ev):
+          k = 0.0000 0.4667 0.4667 (  1336 PWs)   bands (ev):
 
-   -48.7876 -20.7009 -20.6937 -20.6898 -11.9174  -0.8941  -0.2670   0.1329
-     7.8428   9.7572  10.1231  11.7221  12.9550  15.4511  16.2945  17.5817
+   -48.2297 -20.1499 -20.1401 -20.1348 -11.5708  -0.5966   0.0881   0.5291
+     8.5579  10.3122  10.7683  12.3607  13.5131  16.2418  17.0888  18.5826
 
-          k = 0.0000 0.4333 0.4333 (  1414 PWs)   bands (ev):
+          k = 0.0000 0.4333 0.4333 (  1334 PWs)   bands (ev):
 
-   -48.7877 -20.7003 -20.6930 -20.6895 -11.9359  -0.8471  -0.1923   0.1586
-     7.5857   9.7647  10.3484  11.7369  12.7278  15.1181  16.8355  17.4043
+   -48.2298 -20.1491 -20.1392 -20.1345 -11.5930  -0.5443   0.1709   0.5577
+     8.3042  10.3067  10.9868  12.3701  13.2776  15.8452  17.6955  18.3902
 
-          k = 0.0000 0.4000 0.4000 (  1412 PWs)   bands (ev):
+          k = 0.0000 0.4000 0.4000 (  1330 PWs)   bands (ev):
 
-   -48.7877 -20.6995 -20.6924 -20.6893 -11.9559  -0.7830  -0.1205   0.1829
-     7.3238   9.7958  10.5714  11.7761  12.5152  14.7409  17.2269  17.2958
+   -48.2298 -20.1479 -20.1384 -20.1342 -11.6171  -0.4731   0.2507   0.5850
+     8.0421  10.3264  11.2032  12.4045  13.0570  15.4315  18.1977  18.2549
 
-          k = 0.0000 0.3667 0.3667 (  1412 PWs)   bands (ev):
+          k = 0.0000 0.3667 0.3667 (  1342 PWs)   bands (ev):
 
-   -48.7877 -20.6985 -20.6918 -20.6891 -11.9770  -0.7028  -0.0523   0.2056
-     7.0607   9.8512  10.7863  11.8393  12.3177  14.3746  17.0530  17.1412
+   -48.2299 -20.1469 -20.1376 -20.1340 -11.6425  -0.3844   0.3266   0.6106
+     7.7762  10.3720  11.4106  12.4633  12.8522  15.0366  18.0077  18.0834
 
-          k = 0.0000 0.3333 0.3333 (  1400 PWs)   bands (ev):
+          k = 0.0000 0.3333 0.3333 (  1350 PWs)   bands (ev):
 
-   -48.7878 -20.6973 -20.6912 -20.6889 -11.9986  -0.6082   0.0114   0.2266
-     6.7993   9.9309  10.9859  11.9257  12.1361  14.0374  16.8828  16.9876
+   -48.2300 -20.1454 -20.1369 -20.1339 -11.6685  -0.2800   0.3977   0.6344
+     7.5100  10.4436  11.6011  12.5456  12.6636  14.6760  17.8193  17.9302
 
-          k = 0.0000 0.3000 0.3000 (  1404 PWs)   bands (ev):
+          k = 0.0000 0.3000 0.3000 (  1353 PWs)   bands (ev):
 
-   -48.7878 -20.6961 -20.6907 -20.6888 -12.0204  -0.5016   0.0702   0.2456
-     6.5422  10.0344  11.1612  11.9707  12.0339  13.7420  16.7142  16.8564
+   -48.2301 -20.1438 -20.1363 -20.1338 -11.6947  -0.1624   0.4633   0.6561
+     7.2467  10.5407  11.7647  12.4918  12.6498  14.3615  17.6282  17.8026
 
-          k = 0.0000 0.2667 0.2667 (  1402 PWs)   bands (ev):
+          k = 0.0000 0.2667 0.2667 (  1349 PWs)   bands (ev):
 
-   -48.7879 -20.6948 -20.6903 -20.6887 -12.0416  -0.3855   0.1234   0.2626
-     6.2925  10.1604  11.3011  11.8219  12.1622  13.5002  16.5413  16.7494
+   -48.2301 -20.1421 -20.1357 -20.1337 -11.7203  -0.0346   0.5227   0.6756
+     6.9894  10.6619  11.8899  12.3374  12.7740  14.1051  17.4255  17.7014
 
-          k = 0.0000 0.2333 0.2333 (  1406 PWs)   bands (ev):
+          k = 0.0000 0.2333 0.2333 (  1349 PWs)   bands (ev):
 
-   -48.7879 -20.6936 -20.6899 -20.6886 -12.0619  -0.2636   0.1707   0.2775
-     6.0534  10.3066  11.3946  11.6900  12.3079  13.3220  16.3533  16.6669
+   -48.2302 -20.1404 -20.1351 -20.1336 -11.7447   0.0996   0.5756   0.6928
+     6.7417  10.8046  11.9657  12.2004  12.9152  13.9167  17.1981  17.6265
 
-          k = 0.0000 0.2000 0.2000 (  1420 PWs)   bands (ev):
+          k = 0.0000 0.2000 0.2000 (  1337 PWs)   bands (ev):
 
-   -48.7879 -20.6926 -20.6896 -20.6887 -12.0807  -0.1401   0.2118   0.2904
-     5.8288  10.4692  11.4357  11.5753  12.4672  13.2119  16.1351  16.6083
+   -48.2302 -20.1386 -20.1345 -20.1334 -11.7673   0.2356   0.6217   0.7078
+     6.5079  10.9651  11.9878  12.0812  13.0695  13.7998  16.9329  17.5769
 
-          k = 0.0000 0.1667 0.1667 (  1419 PWs)   bands (ev):
+          k = 0.0000 0.1667 0.1667 (  1343 PWs)   bands (ev):
 
-   -48.7880 -20.6914 -20.6893 -20.6886 -12.0975  -0.0198   0.2466   0.3012
-     5.6235  10.6426  11.4295  11.4779  12.6350  13.1628  15.8773  16.5718
+   -48.2302 -20.1371 -20.1342 -20.1335 -11.7875   0.3680   0.6606   0.7204
+     6.2931  11.1373  11.9635  11.9800  13.2311  13.7449  16.6311  17.5498
 
-          k = 0.0000 0.1333 0.1333 (  1423 PWs)   bands (ev):
+          k = 0.0000 0.1333 0.1333 (  1345 PWs)   bands (ev):
 
-   -48.7880 -20.6905 -20.6891 -20.6887 -12.1119   0.0915   0.2751   0.3100
-     5.4430  10.8184  11.3921  11.3980  12.8034  13.1567  15.5932  16.5541
+   -48.2303 -20.1358 -20.1339 -20.1334 -11.8048   0.4906   0.6925   0.7307
+     6.1033  11.3126  11.8971  11.9110  13.3921  13.7331  16.3151  17.5410
 
-          k = 0.0000 0.1000 0.1000 (  1421 PWs)   bands (ev):
+          k = 0.0000 0.1000 0.1000 (  1349 PWs)   bands (ev):
 
-   -48.7880 -20.6897 -20.6888 -20.6886 -12.1235   0.1874   0.2972   0.3168
-     5.2932  10.9847  11.3359  11.3427  12.9614  13.1728  15.3167  16.5499
+   -48.2303 -20.1347 -20.1337 -20.1334 -11.8187   0.5965   0.7172   0.7387
+     5.9453  11.4787  11.8324  11.8502  13.5417  13.7436  16.0188  17.5447
 
-          k = 0.0000 0.0667 0.0667 (  1425 PWs)   bands (ev):
+          k = 0.0000 0.0667 0.0667 (  1357 PWs)   bands (ev):
 
-   -48.7881 -20.6892 -20.6887 -20.6886 -12.1320   0.2619   0.3129   0.3216
-     5.1803  11.1253  11.2913  11.2974  13.0944  13.1945  15.0849  16.5534
+   -48.2303 -20.1340 -20.1336 -20.1334 -11.8289   0.6787   0.7348   0.7444
+     5.8258  11.6191  11.7861  11.7970  13.6660  13.7606  15.7756  17.5542
 
-          k = 0.0000 0.0333 0.0333 (  1425 PWs)   bands (ev):
+          k = 0.0000 0.0333 0.0333 (  1363 PWs)   bands (ev):
 
-   -48.7881 -20.6888 -20.6886 -20.6886 -12.1372   0.3092   0.3223   0.3245
-     5.1100  11.2213  11.2646  11.2665  13.1849  13.2112  14.9300  16.5585
+   -48.2304 -20.1336 -20.1335 -20.1334 -11.8351   0.7310   0.7454   0.7478
+     5.7512  11.7149  11.7584  11.7615  13.7495  13.7741  15.6148  17.5631
 
-          k = 0.0000 0.0000 0.0000 (  1411 PWs)   bands (ev):
+          k = 0.0000 0.0000 0.0000 (  1363 PWs)   bands (ev):
 
-   -48.7881 -20.6885 -20.6885 -20.6885 -12.1390   0.3254   0.3254   0.3254
-     5.0861  11.2557  11.2557  11.2557  13.2173  13.2173  14.8754  16.5608
+   -48.2304 -20.1334 -20.1334 -20.1334 -11.8372   0.7489   0.7489   0.7489
+     5.7258  11.7491  11.7491  11.7491  13.7791  13.7791  15.5584  17.5666
 
      Writing all to output data dir ../../../out/NaCl.save/ :
      XML data file, pseudopotentials, collected wavefunctions
 
-     init_run     :      0.21s CPU      0.21s WALL (       1 calls)
-     electrons    :     16.17s CPU     18.03s WALL (       1 calls)
+     init_run     :      0.85s CPU      0.95s WALL (       1 calls)
+     electrons    :    102.80s CPU    115.99s WALL (       1 calls)
 
      Called by init_run:
      wfcinit      :      0.00s CPU      0.00s WALL (       1 calls)
-     wfcinit:atom :      0.01s CPU      0.01s WALL (     111 calls)
-     wfcinit:wfcr :      0.38s CPU      0.43s WALL (     111 calls)
-     potinit      :      0.00s CPU      0.00s WALL (       1 calls)
-     hinit0       :      0.18s CPU      0.18s WALL (       1 calls)
+     wfcinit:atom :      0.03s CPU      0.03s WALL (     111 calls)
+     wfcinit:wfcr :      2.32s CPU      2.57s WALL (     111 calls)
+     potinit      :      0.02s CPU      0.02s WALL (       1 calls)
+     hinit0       :      0.70s CPU      0.73s WALL (       1 calls)
 
      Called by electrons:
-     c_bands      :     16.17s CPU     18.02s WALL (       1 calls)
-     v_of_rho     :      0.00s CPU      0.00s WALL (       1 calls)
+     c_bands      :    102.79s CPU    115.95s WALL (       1 calls)
+     v_of_rho     :      0.02s CPU      0.02s WALL (       1 calls)
      v_h          :      0.00s CPU      0.00s WALL (       1 calls)
-     v_xc         :      0.00s CPU      0.00s WALL (       1 calls)
-     newd         :      0.01s CPU      0.02s WALL (       1 calls)
+     v_xc         :      0.02s CPU      0.02s WALL (       1 calls)
+     newd         :      0.07s CPU      0.09s WALL (       1 calls)
 
      Called by c_bands:
-     init_us_2    :      0.01s CPU      0.01s WALL (     111 calls)
-     ccgdiagg     :     14.93s CPU     16.62s WALL (     366 calls)
-     wfcrot       :      1.20s CPU      1.35s WALL (     366 calls)
+     init_us_2    :      0.05s CPU      0.07s WALL (     111 calls)
+     ccgdiagg     :     95.17s CPU    107.38s WALL (     357 calls)
+     wfcrot       :      7.41s CPU      8.32s WALL (     357 calls)
 
      Called by sum_band:
 
      Called by *cgdiagg:
-     h_psi        :      9.06s CPU     10.15s WALL (   50126 calls)
-     s_psi        :      2.26s CPU      2.51s WALL (   99886 calls)
+     h_psi        :     56.59s CPU     64.99s WALL (   49635 calls)
+     s_psi        :     12.47s CPU     13.84s WALL (   98913 calls)
 
      Called by h_psi:
-     h_psi:calbec :      1.94s CPU      2.17s WALL (   50126 calls)
-     vloc_psi     :      5.63s CPU      6.32s WALL (   50126 calls)
-     add_vuspsi   :      1.18s CPU      1.32s WALL (   50126 calls)
-     hs_1psi      :      9.65s CPU     10.76s WALL (   49760 calls)
-     s_1psi       :      2.93s CPU      3.25s WALL (   49760 calls)
+     h_psi:calbec :     12.53s CPU     14.50s WALL (   49635 calls)
+     vloc_psi     :     35.94s CPU     41.35s WALL (   49635 calls)
+     add_vuspsi   :      6.49s CPU      7.34s WALL (   49635 calls)
+     hs_1psi      :     59.01s CPU     67.51s WALL (   49278 calls)
+     s_1psi       :     17.70s CPU     19.40s WALL (   49278 calls)
 
      General routines
-     calbec       :      3.45s CPU      3.86s WALL (   99886 calls)
-     fft          :      0.10s CPU      0.10s WALL (      12 calls)
-     fftw         :      4.76s CPU      5.35s WALL (  111232 calls)
-     davcio       :      0.01s CPU      0.01s WALL (     222 calls)
+     calbec       :     22.34s CPU     25.38s WALL (   98913 calls)
+     fft          :      0.16s CPU      0.16s WALL (      12 calls)
+     fftw         :     30.57s CPU     35.23s WALL (  109980 calls)
+     davcio       :      0.02s CPU      0.03s WALL (     222 calls)
 
      Parallel routines
 
-     PWSCF        :     16.64s CPU     18.54s WALL
+     PWSCF        :   1m45.02s CPU   1m58.64s WALL
 
 
-   This run was terminated on:  16:18:27  22Aug2026            
+   This run was terminated on:  16:17:27  18Dec2026            
 
 =------------------------------------------------------------------------------=
    JOB DONE.

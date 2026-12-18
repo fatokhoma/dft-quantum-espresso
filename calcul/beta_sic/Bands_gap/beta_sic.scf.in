@@ -9,7 +9,7 @@
 
 &SYSTEM
   ibrav=2,
-  celldm(1)=8.5,
+  celldm(1)=8.279266,
   nat=2,
   ntyp=2,
   occupations='fixed',

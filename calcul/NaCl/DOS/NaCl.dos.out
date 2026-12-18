@@ -1,5 +1,5 @@
 
-     Program DOS v.7.4 starts on 22Aug2026 at 17:16:30 
+     Program DOS v.7.4 starts on 18Dec2026 at 16:19: 7 
 
      This program is part of the open-source Quantum ESPRESSO suite
      for quantum simulation of materials; please cite
@@ -14,7 +14,7 @@
 
      MPI processes distributed on     1 nodes
      R & G space division:  proc/nbgrp/npool/nimage =       4
-     5616 MiB available memory on the printing compute node when the environment starts
+     6108 MiB available memory on the printing compute node when the environment starts
 
 
      Reading xml data from directory:
@@ -31,22 +31,22 @@
      Parallelization info
      --------------------
      sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
-     Min         168     168     52                 2827     2827     497
-     Max         169     169     54                 2828     2828     498
-     Sum         673     673    211                11311    11311    1989
+     Min         162     162     49                 2693     2693     471
+     Max         163     163     50                 2695     2695     474
+     Sum         649     649    199                10777    10777    1893
 
      Using Slab Decomposition
 
 
-     Check: negative core charge=   -0.000020
+     Check: negative core charge=   -0.000021
 
      Gaussian broadening (read from input): ngauss,degauss=   0    0.005000
 
 
-     DOS          :      0.44s CPU      0.46s WALL
+     DOS          :      1.91s CPU      2.12s WALL
 
 
-   This run was terminated on:  17:16:31  22Aug2026            
+   This run was terminated on:  16:19:10  18Dec2026            
 
 =------------------------------------------------------------------------------=
    JOB DONE.
