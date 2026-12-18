@@ -1,0 +1,9 @@
+&DOS
+  prefix='NaCl',
+  outdir='../../../out/',
+  fildos='NaCl.dos.dat',
+  Emin=-10.0,
+  Emax=20.0,
+  DeltaE=0.01,
+  degauss=0.005,
+/

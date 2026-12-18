@@ -1,0 +1,14 @@
+# Dossier de travail de Quantum ESPRESSO (régénérable)
+out/
+*.save/
+*.wfc*
+*.mix*
+*.igk*
+*.hub*
+charge-density.dat
+
+# Fichiers temporaires
+*.tmp
+CRASH
+.ipynb_checkpoints/
+__pycache__/

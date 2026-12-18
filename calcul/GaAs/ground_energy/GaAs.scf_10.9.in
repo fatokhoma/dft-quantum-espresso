@@ -1,0 +1,33 @@
+&CONTROL
+  calculation='scf',
+  prefix='GaAs',
+  outdir='../../../out/',
+  pseudo_dir='../../../pseudo/SSSP_0.7_pseudos/SSSP_accuracy_pseudos/',
+  tprnfor=.true.,
+  verbosity='high',
+/
+
+&SYSTEM
+  ibrav=2,
+  celldm(1)=10.9,
+  nat=2,
+  ntyp=2,
+  occupations='fixed',
+  ecutwfc=53,
+  ecutrho=212,
+/
+
+&ELECTRONS
+  conv_thr = 1.d-8
+/
+
+ATOMIC_SPECIES
+Ga 69.723 Ga.pbe-dn-kjpaw_psl.1.0.0.UPF
+As 74.921595 As.pbe-n-rrkjus_psl.0.2.UPF
+
+ATOMIC_POSITIONS crystal
+Ga 0.000000 0.000000 0.000000
+As 0.250000 0.250000 0.250000
+
+K_POINTS automatic
+6 6 6 1 1 1

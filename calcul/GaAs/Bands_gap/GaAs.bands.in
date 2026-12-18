@@ -1,0 +1,43 @@
+&CONTROL
+  calculation='bands',
+  prefix='GaAs',
+  outdir='../../../out/',
+  pseudo_dir='../../../pseudo/SSSP_0.7_pseudos/SSSP_efficiency_pseudos/',
+  tprnfor=.true.,
+  verbosity='high',
+/
+
+&SYSTEM
+  ibrav=2,
+  celldm(1)=10.682,
+  nat=2,
+  ntyp=2,
+  occupations='fixed',
+  ecutwfc=52,
+  ecutrho=208,
+  nbnd = 18,
+/
+
+&ELECTRONS
+ conv_thr = 1.d-8
+ diagonalization = 'cg'
+/
+
+ATOMIC_SPECIES
+Ga 69.723 Ga.pbe-dn-rrkjus_psl.0.2.UPF
+As 74.921595 As.pbe-n-rrkjus_psl.0.2.UPF
+
+ATOMIC_POSITIONS crystal
+Ga 0.000000 0.000000 0.000000
+As 0.250000 0.250000 0.250000
+
+K_POINTS tpiba_b
+# tpiba_b = k - points in units of 2pi /a , in format for band calculation
+# number of k - points ( use high - symmetry points only )
+ 5
+# kx , ky , kz , n . of points between this and next one
+  0.5 0.5 0.5 20
+  0.0 0.0 0.0 30
+  0.0 0.0 1.0 30
+  0.0 1.0 1.0 30
+  0.0 0.0 0.0  0

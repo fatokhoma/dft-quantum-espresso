@@ -1,0 +1,43 @@
+&CONTROL
+  calculation='bands',
+  prefix='NaCl',
+  outdir='../../../out/',
+  pseudo_dir='../../../pseudo/SSSP_0.7_pseudos/SSSP_efficiency_pseudos/',
+  tprnfor=.true.,
+  verbosity='high',
+/
+
+&SYSTEM
+  ibrav=2,
+  celldm(1)=10.776588,
+  nat=2,
+  ntyp=2,
+  occupations='fixed',
+  ecutwfc=40,
+  ecutrho=160,
+  nbnd = 16,
+/
+
+&ELECTRONS
+ conv_thr = 1.d-8
+ diagonalization = 'cg'
+/
+
+ATOMIC_SPECIES
+Na 22.9897 Na_pbe_v1.uspp.F.UPF
+Cl 35.4527 Cl.pbe-n-rrkjus_psl.1.0.0.UPF
+
+ATOMIC_POSITIONS crystal
+Na 0.000000 0.000000 0.000000
+Cl 0.500000 0.500000 0.500000
+
+K_POINTS tpiba_b
+# tpiba_b = k - points in units of 2pi /a , in format for band calculation
+# number of k - points ( use high - symmetry points only )
+ 5
+# kx , ky , kz , n . of points between this and next one
+  0.5 0.5 0.5 20
+  0.0 0.0 0.0 30
+  0.0 0.0 1.0 30
+  0.0 1.0 1.0 30
+  0.0 0.0 0.0  0

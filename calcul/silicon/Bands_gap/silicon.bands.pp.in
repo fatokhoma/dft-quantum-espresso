@@ -1,0 +1,6 @@
+&BANDS
+  prefix='silicon',
+  outdir='../../../out/',
+  filband='silicon.bands.dat'
+/
+

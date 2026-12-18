@@ -1,0 +1,6 @@
+&BANDS
+  prefix='cdiamond',
+  outdir='../../../out/',
+  filband='cdiamond.bands.dat'
+/
+

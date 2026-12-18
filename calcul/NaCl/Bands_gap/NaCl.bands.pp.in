@@ -1,0 +1,6 @@
+&BANDS
+  prefix='NaCl',
+  outdir='../../../out/',
+  filband='NaCl.bands.dat'
+/
+

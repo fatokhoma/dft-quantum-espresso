@@ -1,0 +1,41 @@
+&CONTROL
+  calculation='bands',
+  prefix='cdiamond',
+  outdir='../../../out/',
+  pseudo_dir='../../../pseudo/',
+  tprnfor=.true.,
+  verbosity='high',
+/
+
+&SYSTEM
+  ibrav=2,
+  celldm(1)=7,
+  nat=2,
+  ntyp=1,
+  occupations='fixed',
+  ecutwfc=45,
+  ecutrho=180,
+  nbnd = 8,
+/
+
+&ELECTRONS
+ conv_thr = 1.d-8
+/
+
+ATOMIC_SPECIES
+C 28.086 C_pbe_v1.2.uspp.F.UPF
+
+ATOMIC_POSITIONS crystal
+C 0.000000 0.000000 0.000000
+C 0.250000 0.250000 0.250000
+
+K_POINTS tpiba_b
+# tpiba_b = k - points in units of 2pi /a , in format for band calculation
+# number of k - points ( use high - symmetry points only )
+ 5
+# kx , ky , kz , n . of points between this and next one
+  0.5 0.5 0.5 20
+  0.0 0.0 0.0 30
+  0.0 0.0 1.0 30
+  0.0 1.0 1.0 30
+  0.0 0.0 0.0  0

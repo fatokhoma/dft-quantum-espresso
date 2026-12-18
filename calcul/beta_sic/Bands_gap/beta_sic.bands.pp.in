@@ -1,0 +1,6 @@
+&BANDS
+  prefix='beta_sic',
+  outdir='../../../out/',
+  filband='beta_sic.bands.dat'
+/
+
