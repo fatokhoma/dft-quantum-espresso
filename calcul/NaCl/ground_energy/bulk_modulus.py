@@ -33,7 +33,7 @@ from scipy.optimize import curve_fit
 # ============================================================
 
 BOHR_TO_ANGSTROM = 0.529177210903
-RY_A3_TO_GPA = 14710.5
+RY_A3_TO_GPA = 2179.8723  # 1 Ry/A^3 = 13.605693 eV/A^3 x 160.21766 GPa
 
 INPUT_FILE = "res_NaCl.scf.dat"
 OUTPUT_FILE = "Birch_Murnaghan_Parameters.txt"
