@@ -7,7 +7,7 @@ rm -f *.dat *.in *.out
 # (Optionnel) Initialisation / vidage explicite du fichier de résultats
 > res_beta_sic.scf.dat
 
-for a in 6 6.5 7 7.5 8 8.5 9 9.5 10 10.5 11 11.5 ; do
+for a in 8.00 8.05 8.10 8.15 8.20 8.25 8.30 8.35 8.40 8.45 8.50 ; do
     echo "Calcul pour celldm(1) = $a"
 
     cat > beta_sic.scf_${a}.in << EOF

@@ -7,7 +7,7 @@ rm -f *.dat *.in *.out
 # (Optionnel) Initialisation / vidage explicite du fichier de résultats
 > res_silicon.scf.dat
 
-for a in 8.5 9.2 9.5 10 10.5 10.8 11 ; do
+for a in 10.10 10.15 10.20 10.25 10.30 10.35 10.40 10.45 10.50 10.55 10.60 ; do
     echo "Calcul pour celldm(1) = $a"
 
     cat > silicon.scf_${a}.in << EOF
